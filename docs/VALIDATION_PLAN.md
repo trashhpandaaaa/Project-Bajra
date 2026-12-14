@@ -8,21 +8,21 @@ This plan sets out how Project Bajra's methods and research hypotheses are to be
 
 ## Conventions
 
-The conventions of SCIENTIFIC_METHODS.md apply: "(RR §9, L344-351)" cites section and line numbers; RR evidence tags [E], [R], [A] and [P] are kept where they matter (RR, L5); "Not specified in the project documents" marks a gap; "⚠ Discrepancy (to be resolved in DECISIONS.md)" marks a point where RR, PP and MB differ, with each version cited and none preferred. RR calls the two gates "Module A go/no-go" and "Module C go/no-go" (RR §16, L763 and L765); PP calls them Gate A and Gate C (PP §3.5.1, L562; PP §3.5.3, L586). This plan uses Gate A and Gate C.
+The conventions of SCIENTIFIC_METHODS.md apply: "(RR §9, L344-351)" cites section and line numbers; RR evidence tags [E], [R], [A] and [P] are kept where they matter (RR, L5); "Not specified in the project documents" marks a gap; "⚠ Discrepancy (to be resolved in DECISIONS.md)" marks a point where RR, PP and MB differ, with each version cited and none preferred. RR calls the two gates "Module A go/no-go" and "Module C go/no-go" (RR §16, L764 and L766); PP calls them Gate A and Gate C (PP §3.5.1, L562; PP §3.5.3, L586). This plan uses Gate A and Gate C.
 
 ## 1. Principles
 
 | Principle | What the documents say | Source |
 | --- | --- | --- |
 | Targets are not results | "Treat these as targets, never achieved results until testing confirms them." Do not invent "validation metrics". Every claimed capability "must be implemented and tested". | MB §5, L199; MB §2, L64; MB §12, L616 |
-| Gates and thresholds are fixed in advance | Hypotheses are tested against "success thresholds ... fixed in this proposal before any imagery has been processed. Fixing the thresholds in advance guards against the familiar temptation to adjust success criteria after seeing the results." For Module C: "Analysis plan and gate documented before test results are seen"; "Gate defined in advance". | PP §3.1, L406; PP §1.5 SO6, L226; RR §20.2, L889 |
+| Gates and thresholds are fixed in advance | Hypotheses are tested against "success thresholds ... fixed in this proposal before any imagery has been processed. Fixing the thresholds in advance guards against the familiar temptation to adjust success criteria after seeing the results." For Module C: "Analysis plan and gate documented before test results are seen"; "Gate defined in advance". | PP §3.1, L406; PP §1.5 SO6, L226; RR §20.2, L890 |
 | Negative results are published | A Module C model that fails its gate is "published as a negative finding in the Research Lab"; RR's gap analysis calls for "published negative results"; the Research Lab presents "negative results"; a gate decision is "reported whether positive or negative". | RR §9, L370; RR §4, L172; PP §4.2 FR-13, L698; PP §1.5 SO6, L226; PP §3.5.3, L586 |
 | Test data are spatially independent | "Validation is spatially independent wherever possible: leave-one-lake-out for the detector and spatially blocked folds for the susceptibility models." Spatial cross-validation is required because random splits inflate skill. MB requires leave-one-lake-out validation "to reduce spatial leakage". | PP §3.8, L628; RR §9, L366; MB §5, L190 and L225 |
 | Test data are never used for tuning | "Test lakes and test regions are fixed before model development and never used for tuning." Hyperparameters are tuned "so that no lake informs the tuning of a model later tested on it". | PP §3.8, L628; PP §3.3.2, L508; PP §3.5.1, L556 |
 | Results are reported by condition and sensor | "results are reported by condition (clear, shadowed, partly frozen, turbid, cloud edge) and by sensor, not only as overall averages"; MB requires "Results by observation condition". | PP §3.8, L628; MB §5, L197 |
 | Reference data are created blind | "Annotators will work independently without seeing model output". | PP §3.3.2, L508 |
 | Results are reproducible | "Any published result can be regenerated from its recorded code commit and dataset versions", verified by a "Re-run of a sample lake before each release". | PP §4.3 NFR-02, L712; RR §12, L504 |
-| External review | Phase 7 exit criterion: "External review by a glaciologist"; a structured walkthrough with the consulted glaciologist or hydrologist checks "whether the wording and labelling of results could mislead users". | RR §16, L780; PP §7.2, L1056; PP §3.8, L650 |
+| External review | Phase 7 exit criterion: "External review by a glaciologist"; a structured walkthrough with the consulted glaciologist or hydrologist checks "whether the wording and labelling of results could mislead users". | RR §16, L781; PP §7.2, L1056; PP §3.8, L650 |
 
 Not specified in the project documents: the significance level for hypothesis tests, any correction for multiple comparisons, and the number of bootstrap or permutation replicates.
 
@@ -108,16 +108,16 @@ Differences:
 
 ### 3.1 Reference set
 
-- **Size.** "About 600 lake-dates across 30+ lakes" (RR §10.1, L394); "About 600 annotated lake-dates (minimum 400) across at least 30 lakes" (PP §1.5 SO1, L221; PP Table 3.3, L502); [R] "accept 400 lake-dates as a floor" (RR §20.2, L884).
+- **Size.** "About 600 lake-dates across 30+ lakes" (RR §10.1, L394); "About 600 annotated lake-dates (minimum 400) across at least 30 lakes" (PP §1.5 SO1, L221; PP Table 3.3, L502); [R] "accept 400 lake-dates as a floor" (RR §20.2, L885).
 - **Stratification.** "by sensor, season and condition (clear, shadow, ice, turbid, cloud edge)" (RR §10.1, L394; PP Table 3.3, L502). Difficult conditions "will be deliberately over-represented across all sensors" (PP §3.3.2, L508).
 - **Lake selection.** At least 30 lakes "selected from the GLO and ICIMOD inventories to cover shaded valleys, frequently frozen lakes, turbid proglacial lakes and small lakes" (PP §3.2, L464).
 - **Blinding and fixing.** Annotators work "without seeing model output, and test lakes will be fixed before model development begins" (PP §3.3.2, L508).
-- **Start.** "Begin with a small manually verified pilot dataset" (MB §9, L479); "Draft annotation guideline v0.1 and pilot it on 20 lake-dates" (RR §21, L930).
+- **Start.** "Begin with a small manually verified pilot dataset" (MB §9, L479); "Draft annotation guideline v0.1 and pilot it on 20 lake-dates" (RR §21, L931).
 - How the test lakes fixed in advance (PP L508, L628) relate to the leave-one-lake-out rotation, for example through nested cross-validation, is Not specified in the project documents.
 
 ### 3.2 Methods compared and validation scheme
 
-- Methods: fixed NDWI and MNDWI thresholds, per-scene Otsu thresholding and the Random Forest, "compared on the same held-out lakes" (PP §3.5.1, L552-556; MB §5, L179-184; RR §21, L902).
+- Methods: fixed NDWI and MNDWI thresholds, per-scene Otsu thresholding and the Random Forest, "compared on the same held-out lakes" (PP §3.5.1, L552-556; MB §5, L179-184; RR §21, L903).
 - Leave-one-lake-out "across at least 30 annotated lakes" (RR §9, L350; PP §3.5.1, L562; MB §5, L190).
 - Hyperparameters tuned "by grouped cross-validation so that no lake informs the tuning of a model later tested on it" (PP §3.5.1, L556); "Grouped CV tuning, no lake in two folds" and "Pixel sampling stratified by condition" (PP Figure 4.4, L874-875).
 
@@ -153,7 +153,7 @@ Differences:
 | IoU | "median IoU of at least 0.85" | "a median IoU of at least 0.85" | "median IoU ≥ 0.85" |
 | Area error | "median area error within 5%" | "a median absolute area error of no more than 5%" | "median area error ≤ 5%" |
 | Validation | Leave-one-lake-out (RR §9, L350) | "under leave-one-lake-out validation" | Leave-one-lake-out (MB §5, L190) |
-| Date | 14 May 2027 (RR §16, L763) | "planned for 14 May 2027" (PP L562; PP Table 7.1, L1058) | No date |
+| Date | 14 May 2027 (RR §16, L764) | "planned for 14 May 2027" (PP L562; PP Table 7.1, L1058) | No date |
 
 ⚠ Discrepancy (to be resolved in DECISIONS.md): **Gate A area-error statistic.** PP specifies the median of absolute area errors (PP §3.5.1, L562; PP Table 3.6, L636: "Gate A: median absolute error ≤ 5%"). RR ("median area error within 5%", RR §9, L351) and MB ("median area error ≤ 5%", MB §5, L199) do not say whether the median is taken over signed or absolute errors.
 
@@ -162,13 +162,13 @@ What the gate decides and what happens if it is missed:
 - "The detector proceeds to full processing only if" the gate is met; otherwise "the features, labels or scene-selection rules will be revised before the lake histories are produced" (PP §3.5.1, L562; PP Figure 3.1, L420-422).
 - "Gate A decides whether detector outputs are used to build the lake histories" (PP §4.7, L867); "Gate A decides which detector is used" (PP Table 6.1, L997).
 - Contingency if the detector fails: "Revise features and labels; restrict histories to clear observations; report the shortfall as a finding" (PP Table 7.2, L1075).
-- Phase 4 exit criterion: "Module A gate met" (RR §16, L777); "Gate A met" (PP Table 7.1, L1053).
+- Phase 4 exit criterion: "Module A gate met" (RR §16, L778); "Gate A met" (PP Table 7.1, L1053).
 
 ### 3.7 Condition that would justify a U-Net
 
 - [R] "Consider a U-Net only if the Random Forest misses that bar on ice or shadow cases and at least several hundred annotated chips exist." (RR §9, L351)
 - "A U-Net will be considered in a later phase only if the Random Forest misses its targets on shadowed or frozen lakes and several hundred annotated image chips are available." (PP §3.5.1, L558)
-- U-Net and Sentinel-1 "become phase 2 options, triggered by the Module A gate" (RR §20.1, L874). PyTorch or TensorFlow only "if a later, justified research experiment requires them" (MB §3, L105).
+- U-Net and Sentinel-1 "become phase 2 options, triggered by the Module A gate" (RR §20.1, L875). PyTorch or TensorFlow only "if a later, justified research experiment requires them" (MB §3, L105).
 - "Several hundred" is not quantified further and the chip size is Not specified in the project documents.
 
 ### 3.8 Tests for H1a and H1b
@@ -184,10 +184,10 @@ What the gate decides and what happens if it is missed:
 
 | Lake | Series | Years | Values recorded in RR | Source |
 | --- | --- | --- | --- | --- |
-| Imja Tsho | Haritashya et al. (2018) | 1956–2017 | 0.03 km² (1956, seven ponds); 0.07 km² (1964); 0.19 km² (1975); 0.40 km² (1984); 0.60 km² (1992); 1.06 km² (May 2009); 1.28 km² plus 0.12 km² for Amphulapche Lake (October 2014); 1.30–1.33 km² (2017) | RR §9, L358; RR Appendix A6, L1098; PP §2.4, L288 |
-| Lower Barun | Haritashya et al. (2018) | 1975–2017 | 0.04 km² (1975) to 1.8 km² (2017); up 34% over 2000–2017 and by 0.19 km² in the last three years | RR §9, L358; RR Appendix A6, L1118; PP §2.4, L288 |
-| Tsho Rolpa | Kayastha and Maskey (2024) | 1959–2021 | 0.23 km² (1959) to 1.65 km² (2021) | RR §9, L358; RR Appendix A6, L1107; PP §2.4, L288 |
-| Tsho Rolpa | ICIMOD (2019) | Growth over 2010–2015; the date of the area figure is Not specified in the project documents | About 1.6 km², with 3.3% growth over 2010–2015 | RR Appendix A6, L1108 |
+| Imja Tsho | Haritashya et al. (2018) | 1956–2017 | 0.03 km² (1956, seven ponds); 0.07 km² (1964); 0.19 km² (1975); 0.40 km² (1984); 0.60 km² (1992); 1.06 km² (May 2009); 1.28 km² plus 0.12 km² for Amphulapche Lake (October 2014); 1.30–1.33 km² (2017) | RR §9, L358; RR Appendix A6, L1099; PP §2.4, L288 |
+| Lower Barun | Haritashya et al. (2018) | 1975–2017 | 0.04 km² (1975) to 1.8 km² (2017); up 34% over 2000–2017 and by 0.19 km² in the last three years | RR §9, L358; RR Appendix A6, L1119; PP §2.4, L288 |
+| Tsho Rolpa | Kayastha and Maskey (2024) | 1959–2021 | 0.23 km² (1959) to 1.65 km² (2021) | RR §9, L358; RR Appendix A6, L1108; PP §2.4, L288 |
+| Tsho Rolpa | ICIMOD (2019) | Growth over 2010–2015; the date of the area figure is Not specified in the project documents | About 1.6 km², with 3.3% growth over 2010–2015 | RR Appendix A6, L1109 |
 
 Further benchmarks named in the documents:
 
@@ -216,17 +216,17 @@ Further benchmarks named in the documents:
 | --- | --- | --- | --- |
 | Langmale lake, upper Barun valley | 20 April 2017 | [E] Byers et al. (2019) (RR §2, L124) | H2 positive control (RR L440; PP L570) |
 | Upper and lower Ngole lakes, Thame valley | 16 August 2024 | [E] Khadka et al. (2026) (RR §2, L122) | H2 positive control (RR L440; PP L570) |
-| Purepu supraglacial lake, Tibet | 12–15 July 2023 | [P] EGUsphere preprint (RR Appendix A2, L1062); PP cites the preprint Q. Xu et al. (2026) (PP §3.5.2, L570; PP §8.2, L1209) | H2 positive control (RR L440; PP L570) |
+| Purepu supraglacial lake, Tibet | 12–15 July 2023 | [P] EGUsphere preprint (RR Appendix A2, L1063); PP cites the preprint Q. Xu et al. (2026) (PP §3.5.2, L570; PP §8.2, L1209) | H2 positive control (RR L440; PP L570) |
 | Purepu supraglacial lake, Tibet | 8 July 2025 | [P] (RR §2, L121) | H2 positive control (RR L440; PP L570) |
 | Tsho Rolpa lowering | 2000 (3 m) | RR §3, L150; PP §2.7, L327 | Disputed; see below |
-| Imja Tsho lowering | 2016 (about 3.4 m) | RR §3, L151; RR Appendix B, L1202 | Disputed; see below |
+| Imja Tsho lowering | 2016 (about 3.4 m) | RR §3, L151; RR Appendix B, L1203 | Disputed; see below |
 
 ⚠ Discrepancy (to be resolved in DECISIONS.md): **positive controls for change detection.** RR uses the 2000 Tsho Rolpa and 2016 Imja lowerings as positive controls together with Langmale 2017 and Ngole 2024 (RR §9, L357). PP treats the lowerings as "a harder test, since lowering a lake by about 3 m may reduce its area only slightly", reported "as a measure of sensitivity, not as part of H2" (PP §3.5.2, L570; PP Table 2.1, L317). See SCIENTIFIC_METHODS.md §6.6.
 
 - **Event recall.** "Share of documented drainages flagged in the first clear post-event scene"; target "H2: all test events" (PP Table 3.6, L640).
 - **False-flag rate.** "Flags per ten lake-years at lakes without reported events"; target "H2: fewer than one" (PP Table 3.6, L641; RR §11, L440). "Lakes with no reported events supply the false-flag rate." (PP §3.5.2, L570)
 - **Flag rule.** A flag is raised when the area falls between two consecutive high-confidence observations by more than their combined uncertainty (PP §3.5.2, L570). Every flag goes to manual review, never to an alert (RR §9, L357; PP §3.5.2, L570; MB §5, L211).
-- The two Purepu events rest on sources tagged [P] or preprints; RR asks that [P] items be checked against the primary source before reuse (RR Appendix A, L1036).
+- The two Purepu events rest on sources tagged [P] or preprints; RR asks that [P] items be checked against the primary source before reuse (RR Appendix A, L1037).
 - Not specified in the project documents: which lakes and how many lake-years form the false-flag sample; what makes a scene "clear" for the first post-event scene; how recall is reported for the sensitivity test on lowerings.
 
 ## 5. Module C validation and Gate C
@@ -246,7 +246,7 @@ Further benchmarks named in the documents:
 
 The value of k and the F1 threshold are Not specified in the project documents.
 
-**Gate C** (planned for 30 July 2027; RR §16, L765; PP §3.5.3, L586):
+**Gate C** (planned for 30 July 2027; RR §16, L766; PP §3.5.3, L586):
 
 ⚠ Discrepancy (to be resolved in DECISIONS.md): **Gate C definition.** RR: the model reaches the risk page "only if it beats both logistic regression and the rule baseline on PR-AUC under spatial cross-validation, with non-overlapping bootstrap intervals" (RR §9, L370). PP: scores leave the Research Lab "only if the model outperforms the prevalence and rule-based baselines in PR-AUC under spatial cross-validation, with non-overlapping bootstrap intervals; a decision tree, Random Forest or XGBoost model must, in addition, outperform logistic regression in the same way" (PP §3.5.3, L586). MB requires "the validation gate defined in the research report" (MB §5, L229; MB §9, L505). The name of the page the scores reach is a further discrepancy (SCIENTIFIC_METHODS.md §7.9).
 
@@ -254,7 +254,7 @@ Outcome reporting:
 
 - If passed: a relative ranking among inventoried lakes, labelled "predicted", shown with intervals, and never described as outburst probabilities (PP §3.5.3, L586).
 - If not passed: "published as a negative finding in the Research Lab" (RR §9, L370); "reported as a negative finding" (PP §3.5.3, L586).
-- Phase 4 exit: "Module C gate decided either way" (RR §16, L777); "Gate C decided either way" (PP Table 7.1, L1053).
+- Phase 4 exit: "Module C gate decided either way" (RR §16, L778); "Gate C decided either way" (PP Table 7.1, L1053).
 - Independent comparison: the IDEA expert judgements, collected without experts seeing ICIMOD's ranks or model output (RR §10.1, L395; PP §3.3.2, L510). How the comparison is quantified is Not specified in the project documents.
 - Context only: [P] a 2026 preprint reports terrain-based scores near 0.9 falling to 0.54–0.76 against matched controls (RR §9, L366). This is not a Project Bajra target.
 
@@ -273,7 +273,7 @@ Outcome reporting:
 - Ground truth: "Published model outputs; field-checked assets". Headline metric: "Positional and attribute accuracy of assets" (RR §9, L342).
 - Positional accuracy: "GNSS accuracy and agreement on the 10% of re-measured assets", "Reported per asset type" (PP Table 3.6, L645).
 - Field quality control: [R] "GNSS accuracy recorded per point, photos for every asset, and a 10% re-measurement by a second team member" (RR §10.6, L431; PP Table 3.3, L504). Fieldwork exit criterion: "Quality-control checks passed" (PP Table 7.1, L1052).
-- Digitised scenario extents record their positional error (RR §20.2, L885; PP §3.4, L546; PP §3.6, L618).
+- Digitised scenario extents record their positional error (RR §20.2, L886; PP §3.4, L546; PP §3.6, L618).
 - Errors found in the field are corrected in OpenStreetMap where appropriate (PP §3.6, L614; RR §10.1, L396).
 - RQ4 test: growth ratios with bootstrap resampling over settlements (RR §11, L442; PP §3.8, L648); the period is a discrepancy (§2, RQ4).
 - Not specified in the project documents: how attribute accuracy is measured; any numeric positional or attribute accuracy target.
@@ -286,7 +286,7 @@ Outcome reporting:
 - "Two independent annotators; a glaciologist adjudicates disagreements above a set IoU threshold; agreement reported" (PP Table 3.3, L502); "each outline will record the guideline version used" (PP §3.3.2, L508).
 - Annotation records hold the annotator code, guideline version, condition flags and whether the outline was adjudicated (RR §13, L533).
 - Inter-annotator IoU is the "Practical ceiling on demonstrable accuracy" (PP Table 3.6, L638).
-- Phase 3 exit criterion: "Inter-annotator agreement reported; data dictionary complete" (RR §16, L776; PP Table 7.1, L1051).
+- Phase 3 exit criterion: "Inter-annotator agreement reported; data dictionary complete" (RR §16, L777; PP Table 7.1, L1051).
 - The IoU threshold that triggers adjudication is Not specified in the project documents.
 
 ### 7.2 Structured expert judgement
@@ -316,9 +316,9 @@ Sample size:
 
 ## 8. Gate calendar and exit criteria
 
-RR §16 (L751-780) and PP §7 (L1016-1061) give the same dates. MB gives no calendar dates: milestones M0–M7 are worked through "sequentially" (MB §9, L408), and after Milestone 0 is verified, work stops until approval is given to move to the next milestone (MB §12, L605-614). How the RR and PP phases map to MB milestones is Not specified in the project documents.
+RR §16 (L752-781) and PP §7 (L1016-1061) give the same dates. MB gives no calendar dates: milestones M0–M7 are worked through "sequentially" (MB §9, L408), and after Milestone 0 is verified, work stops until approval is given to move to the next milestone (MB §12, L605-614). How the RR and PP phases map to MB milestones is Not specified in the project documents.
 
-| Phase or milestone | Dates (RR §16; PP §7.2) | Exit criterion, RR §16 (L772-780) | Exit criterion, PP Table 7.1 (L1047-1056) |
+| Phase or milestone | Dates (RR §16; PP §7.2) | Exit criterion, RR §16 (L773-781) | Exit criterion, PP Table 7.1 (L1047-1056) |
 | --- | --- | --- | --- |
 | 1 Research and feasibility | 2 Dec 2026 to 8 Jan 2027 | "Pilot lake and scope confirmed by reviewers" | "Pilot lake and scope confirmed by the supervisor" |
 | 2 Technical architecture | 11 Jan to 5 Feb 2027 | "Architecture review passed" | "Architecture review passed" |
@@ -328,16 +328,16 @@ RR §16 (L751-780) and PP §7 (L1016-1061) give the same dates. MB gives no cale
 | 5 Geospatial platform | 15 Feb to 25 Jun 2027 | "All ten interactions work on an ordinary laptop" | "Explorer interactions work on an ordinary laptop" |
 | 6 Application integration | 1 Jun to 27 Aug 2027 | "A pipeline run appears in the UI with provenance visible" | "A pipeline run appears in the interface with its provenance visible" |
 | 7 Validation and documentation | 2 Aug to 15 Oct 2027 | "External review by a glaciologist; limitations shown in the product" | "External review by a glaciologist" |
-| Milestone | 8 Jan 2027 | "Gate: report approved" (RR L761) | "Scope confirmed" (PP Figure 7.1, L1035) |
-| Ethics approval (target) | 1 Mar 2027 | RR L762 | PP L1057 |
-| Gate A | 14 May 2027 | RR L763 | PP L1058 |
-| MVP demonstration | 2 Jul 2027 | RR L764 | PP L1059 |
-| Gate C | 30 Jul 2027 | RR L765 | PP L1060 |
-| Final demonstration and paper draft | 15 Oct 2027 | RR L766 ("validated release and paper draft", RR L28) | PP L1061 ("validated release", PP Table 6.1, L996) |
+| Milestone | 8 Jan 2027 | "Gate: report approved" (RR L762) | "Scope confirmed" (PP Figure 7.1, L1035) |
+| Ethics approval (target) | 1 Mar 2027 | RR L763 | PP L1057 |
+| Gate A | 14 May 2027 | RR L764 | PP L1058 |
+| MVP demonstration | 2 Jul 2027 | RR L765 | PP L1059 |
+| Gate C | 30 Jul 2027 | RR L766 | PP L1060 |
+| Final demonstration and paper draft | 15 Oct 2027 | RR L767 ("validated release and paper draft", RR L28) | PP L1061 ("validated release", PP Table 6.1, L996) |
 
-⚠ Discrepancy (to be resolved in DECISIONS.md): **phase exit criteria and milestone naming.** The dates agree, but: the 8 January 2027 milestone is "Gate: report approved" in RR and "Scope confirmed" in PP; phase 1 is confirmed "by reviewers" (RR) or "by the supervisor" (PP); RR's phase 4 deliverables include "Module D baselines" (RR L777) and PP's do not (PP L1053); the phase 5 exit is "All ten interactions" (RR) against "Explorer interactions" (PP); RR's phase 7 exit adds "limitations shown in the product"; only PP gives a fieldwork exit criterion; and the phase 6 page list says "Risk (expert assessments first)" in RR (L779) and "Assessments" in PP (L1055).
+⚠ Discrepancy (to be resolved in DECISIONS.md): **phase exit criteria and milestone naming.** The dates agree, but: the 8 January 2027 milestone is "Gate: report approved" in RR and "Scope confirmed" in PP; phase 1 is confirmed "by reviewers" (RR) or "by the supervisor" (PP); RR's phase 4 deliverables include "Module D baselines" (RR L778) and PP's do not (PP L1053); the phase 5 exit is "All ten interactions" (RR) against "Explorer interactions" (PP); RR's phase 7 exit adds "limitations shown in the product"; only PP gives a fieldwork exit criterion; and the phase 6 page list says "Risk (expert assessments first)" in RR (L780) and "Assessments" in PP (L1055).
 
-Planning assumptions: [A] "Dates assume three to four students at 15–20 hours a week and ethics approval by March 2027." (RR §16, L726); PP adds that the schedule "has not been checked against the college's submission deadlines" (PP §7.3, L1065). The MVP demonstration needs only Modules A, B and E; Modules C and D (RR) or the susceptibility experiment and survey (PP) can slip without delaying it (RR §16, L770; PP §6.1, L990).
+Planning assumptions: [A] "Dates assume three to four students at 15–20 hours a week and ethics approval by March 2027." (RR §16, L727); PP adds that the schedule "has not been checked against the college's submission deadlines" (PP §7.3, L1065). The MVP demonstration needs only Modules A, B and E; Modules C and D (RR) or the susceptibility experiment and survey (PP) can slip without delaying it (RR §16, L771; PP §6.1, L990).
 
 ## 9. Software acceptance criteria per milestone (MB §9)
 
@@ -373,7 +373,7 @@ One row per gate and hypothesis, followed by the other pre-specified checks. Eve
 | H3b | ⚠ RR: event discrimination scores lower PR-AUC than expert emulation. PP: event-based discrimination shows less gain in PR-AUC over its prevalence baseline than expert emulation, with ROC-AUC as a secondary check (RR §11, L441; PP L205, L648) | Not evaluated | None yet |
 | H4 | Built-up surface inside the published Tsho Rolpa footprints grew faster than in the rest of Dolakha district over 2000–2020 (RR) or 2000–2018 (PP) ⚠; growth ratios with bootstrap over settlements (RR §11, L442; PP L206) | Not evaluated | None yet |
 | H5 (conditional on ethics approval) | Households lower above the river, and those with past evacuation experience, more often identify the official warning signal (RR) or an official warning channel (PP) correctly ⚠; logistic regression with settlement random effects (RR §11, L443; PP L207) | Not evaluated | None yet |
-| Reference set volume and agreement | About 600 lake-dates (floor 400) across at least 30 lakes; inter-annotator IoU reported (RR §10.1, L394; RR §20.2, L884; PP L221, L502) | Not evaluated | None yet |
+| Reference set volume and agreement | About 600 lake-dates (floor 400) across at least 30 lakes; inter-annotator IoU reported (RR §10.1, L394; RR §20.2, L885; PP L221, L502) | Not evaluated | None yet |
 | Area-uncertainty interval coverage and confidence check | Coverage of reference areas by stated intervals; whether low-confidence observations have larger errors; no numeric target specified (PP §3.5.1, L560; PP Table 3.6, L637) | Not evaluated | None yet |
 | External comparison with GLO | Agreement with GLO outlines quantified; no numeric target specified (RR §9, L350; PP L223) | Not evaluated | None yet |
 | Agreement with published area series | Difference from published values relative to combined uncertainty, per lake and epoch; no numeric target specified (PP Table 3.6, L639) | Not evaluated | None yet |

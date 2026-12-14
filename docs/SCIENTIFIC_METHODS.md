@@ -9,7 +9,7 @@ This document specifies the scientific methods Project Bajra plans to use for la
 ## Conventions
 
 - **Citations.** "(RR §9, L344-351)" means section 9 of RR, lines 344–351 of the file. Unnumbered sections are cited by heading, for example (RR "Risk vocabulary", L47-58). PP and MB are cited by their own section numbers.
-- **Evidence tags.** RR's tags are kept where they matter: [E] established, [R] recommendation, [A] assumption, [P] preliminary (RR, L5 and L38-45). Items tagged [P] come from news, agency pages, preprints or search summaries and must be checked against the primary source before reuse (RR Appendix A, L1036).
+- **Evidence tags.** RR's tags are kept where they matter: [E] established, [R] recommendation, [A] assumption, [P] preliminary (RR, L5 and L38-45). Items tagged [P] come from news, agency pages, preprints or search summaries and must be checked against the primary source before reuse (RR Appendix A, L1037).
 - **Gaps.** "Not specified in the project documents" means RR, PP and MB are all silent. Nothing has been filled in from other sources.
 - **Disagreements.** "⚠ Discrepancy (to be resolved in DECISIONS.md)" marks a point on which RR, PP and MB differ. Each version is quoted with its citation; none is preferred here. All of them are listed in the appendix.
 - **Standard definitions.** Formulas are labelled "standard definition" and attributed to the original paper that RR or PP cites.
@@ -36,7 +36,7 @@ PP agrees that mapping, event cataloguing and warning are done elsewhere, that w
 ### 1.3 Scope
 
 - "Project Bajra is NOT an operational early-warning system. Never claim that it can predict the exact timing of a GLOF." (MB §1, L34)
-- [R] "State the scope in the product itself: Project Bajra monitors lakes and downstream exposure, not every cryosphere hazard." (RR §1.6, L112). The 26 August 2026 Gyirong–Rasuwa disaster, which ICIMOD's preliminary synthesis calls "a cascading cryospheric geohazard rather than a conventional glacial lake outburst flood" ([P], RR §1.4, L97), began without a lake; cascades are a later research track (RR §20.1, L877).
+- [R] "State the scope in the product itself: Project Bajra monitors lakes and downstream exposure, not every cryosphere hazard." (RR §1.6, L112). The 26 August 2026 Gyirong–Rasuwa disaster, which ICIMOD's preliminary synthesis calls "a cascading cryospheric geohazard rather than a conventional glacial lake outburst flood" ([P], RR §1.4, L97), began without a lake; cascades are a later research track (RR §20.1, L878).
 - PP in scope: satellite analysis of Tsho Rolpa (pilot) and Imja Tsho (benchmark) for 1988–2026 from Landsat and Sentinel-2; at least 30 further lakes used only to train and validate the lake detector; the lakes whose documented drainage events test RQ2; downstream exposure along the Tsho Rolpa outburst path; and the susceptibility experiment over the lakes in ICIMOD's 2020 inventory (PP §1.6, L232).
 - PP conditional items: the survey and key-informant interviews (ethics approval); susceptibility scores outside the Research Lab (Gate C); the event-based RQ3 design (enough matched cases); Imja Tsho exposure (published scenario files) (PP §1.6, L234).
 - PP out of scope: "Early warning, alerts or notifications of any kind; forecasting the timing or probability of an outburst at a specific lake; dam-breach and hydraulic flood modelling ...; lake volume estimates beyond published bathymetric surveys; vulnerability and risk indices; cascading hazards that begin without a lake ...; radar (Sentinel-1) water mapping, deep-learning segmentation models such as U-Net, and slope-deformation analysis; user accounts; and analysis of lakes beyond those listed above." (PP §1.6, L236)
@@ -49,14 +49,14 @@ PP agrees that mapping, event cataloguing and warning are done elsewhere, that w
 | "The first AI system for Himalayan glacial lakes" | GLO and others already map lakes with deep learning | RR §4, L182; PP §2.8, L346 |
 | "Predicts GLOFs", or any statement of when a specific lake will burst | No validated method forecasts the timing of a specific lake's outburst | RR §4, L183; PP §2.8, L346; MB §1, L34 |
 | "Nepal's first lake inventory" | ICIMOD inventories date back to 2001 | RR §4, L184; PP §2.8, L346 |
-| Early-warning system, alerts or notifications | Warning is DHM's mandate; alerts of any kind are out of scope | RR §3, L161; RR §19.3, L857; RR §21, L921; PP Abstract, L43; PP §1.6, L236; MB §7 "F. Experimental Risk Research", L365 |
-| Site-specific "outburst probabilities" | Susceptibility scores, if ever shown, are a relative ranking | RR §19.3, L857; PP §3.5.3, L586 |
+| Early-warning system, alerts or notifications | Warning is DHM's mandate; alerts of any kind are out of scope | RR §3, L161; RR §19.3, L858; RR §21, L922; PP Abstract, L43; PP §1.6, L236; MB §7 "F. Experimental Risk Research", L365 |
+| Site-specific "outburst probabilities" | Susceptibility scores, if ever shown, are a relative ranking | RR §19.3, L858; PP §3.5.3, L586 |
 | Lake-area growth as an outburst predictor on its own | [E] Himalayan GLOFs have held at about 1.3 a year since the late 1980s while lakes expanded (Veh et al., 2019) | RR §1, L66; RR §1.6, L109; PP §1.1, L165 |
 | A lake without recorded outbursts is safe | A lake that has not burst is not proven stable | MB §5, L227; RR §9, L362; PP §1.2, L189 |
 | An asset inside a scenario footprint will be damaged | MB forbids this claim | MB §5, L237 |
 | A susceptibility score as a flood forecast | The risk vocabulary separates relative susceptibility from forecasting | RR "How to read this report", L34; PP §1.1, L169 |
 | "Trigger detected", "elevated GLOF risk this week", "danger level" | Anomalies are described against a stated baseline, never as triggers | RR "Risk vocabulary", L56; RR §9, L377; PP §4.9, L912 |
-| A published or experimental flood scenario as a forecast | Scenario layers carry "Simulated scenario, not a forecast" | RR §14.3, L638; PP §3.6, L618; PP §4.2 FR-10, L695 |
+| A published or experimental flood scenario as a forecast | Scenario layers carry "Simulated scenario, not a forecast" | RR §14.3, L639; PP §3.6, L618; PP §4.2 FR-10, L695 |
 | SHAP attributions as physical causes | SHAP explains a model's output, not physical causation | RR §9, L369; PP §2.5, L300; PP §3.5.3, L584 |
 | Success at expert emulation as ability to anticipate outbursts | Expert-emulation labels are partly circular | PP §1.7, L244; PP §3.5.3, L578 |
 | A trend in Himalayan GLOF frequency | Inventories disagree (Veh et al., 2019: no trend; Zhang et al., 2023: rising frequency since 1980); cite both and do not pick a side without own analysis | RR §8.1, L297; PP §1.1, L165 |
@@ -92,9 +92,9 @@ PP §1.7 (L240-246) summarises them: the satellite record is uneven (monsoon clo
 | Imja Tsho | GL086925E27898N (27.898° N, 86.925° E) | Validation benchmark: "Run the same detection and change pipeline here to test it against the densest independent record in Nepal" (RR §5.3, L231) | "Satellite analysis and validation benchmark" (PP Table 3.1, L460) | "benchmark" (MB §1, L23) |
 | Lower Barun | GL087092E27798N (27.798° N, 87.092° E) | Third lake; its planned lowering "creates a before-and-after natural experiment for phase 2" (RR §5.3, L232; RR Executive summary, L23) | "Future work" (PP Table 3.1, L460); planned expansion lake (PP §1.6, L236) | "comparison and potential phase-two expansion" (MB §1, L24) |
 
-The same ICIMOD IDs appear in RR Appendix A5 (L1088-1090).
+The same ICIMOD IDs appear in RR Appendix A5 (L1089-1091).
 
-⚠ Discrepancy (to be resolved in DECISIONS.md): **Lower Barun's place in RQ1 and the MVP.** RR's RQ1 covers "Tsho Rolpa, Imja Tsho and Lower Barun" (RR §11, L439; RR §21, L901) and RR's MVP data include per-scene outlines for "Tsho Rolpa, Imja and Lower Barun, 1988–2026" (RR §21, L908), while RR also calls Lower Barun the phase 2 lake (RR L23; RR §21, L900). MB's primary research question covers all three lakes (MB §1, L30). PP restricts RQ1 and the lake histories to Tsho Rolpa and Imja Tsho (PP §1.3, L203; PP §1.5 SO3, L223), postpones "the Lower Barun analysis" (PP §6.2, L1008) and asks the supervisor to confirm that Lower Barun is outside the assessed scope (PP Appendix A item 16, L1308).
+⚠ Discrepancy (to be resolved in DECISIONS.md): **Lower Barun's place in RQ1 and the MVP.** RR's RQ1 covers "Tsho Rolpa, Imja Tsho and Lower Barun" (RR §11, L439; RR §21, L902) and RR's MVP data include per-scene outlines for "Tsho Rolpa, Imja and Lower Barun, 1988–2026" (RR §21, L909), while RR also calls Lower Barun the phase 2 lake (RR L23; RR §21, L901). MB's primary research question covers all three lakes (MB §1, L30). PP restricts RQ1 and the lake histories to Tsho Rolpa and Imja Tsho (PP §1.3, L203; PP §1.5 SO3, L223), postpones "the Lower Barun analysis" (PP §6.2, L1008) and asks the supervisor to confirm that Lower Barun is outside the assessed scope (PP Appendix A item 16, L1308).
 
 ### 2.2 Lake attributes (RR §5.1)
 
@@ -119,9 +119,9 @@ Sources as given by RR (RR §5.1, L207): Imja and Lower Barun areas, bathymetry 
 
 Notes from the documents:
 
-- The Imja lowering is given as 3.4 m in the ICIMOD 2020 report's text and 4 m in its table; RR resolves this as "Use 3.4 m, as in the text and UNDP sources" (RR Appendix B, L1202).
-- The Tsho Rolpa 2019 dataset licence and the Tsho Rolpa volume from the 2009 and 2019 surveys are not confirmed at source (RR Appendix B, L1194-1195).
-- Road access along the Tama Koshi corridor and the Gaurishankar Conservation Area permit position are assumptions to confirm (RR Appendix B, L1203-1204).
+- The Imja lowering is given as 3.4 m in the ICIMOD 2020 report's text and 4 m in its table; RR resolves this as "Use 3.4 m, as in the text and UNDP sources" (RR Appendix B, L1203).
+- The Tsho Rolpa 2019 dataset licence and the Tsho Rolpa volume from the 2009 and 2019 surveys are not confirmed at source (RR Appendix B, L1195-1196).
+- Road access along the Tama Koshi corridor and the Gaurishankar Conservation Area permit position are assumptions to confirm (RR Appendix B, L1204-1205).
 
 ### 2.3 Weighted scoring and its sensitivity
 
@@ -146,13 +146,13 @@ PP reports the same totals from "nine weighted criteria" (PP §3.2, L444).
 
 ### 2.4 What changes the pilot choice
 
-- "The choice therefore turns on whether original field data is truly required. The brief says it is." (RR §5.2, L226). "If fieldwork proves impossible, Imja should become the pilot." (RR §5, L188); "Imja leads only if fieldwork is dropped" (RR §21, L900). PP assumes fieldwork is required and states that otherwise "Imja Tsho would become the better pilot" (PP §3.2, L448), and lists this for supervisor confirmation (PP Appendix A item 5, L1297).
+- "The choice therefore turns on whether original field data is truly required. The brief says it is." (RR §5.2, L226). "If fieldwork proves impossible, Imja should become the pilot." (RR §5, L188); "Imja leads only if fieldwork is dropped" (RR §21, L901). PP assumes fieldwork is required and states that otherwise "Imja Tsho would become the better pilot" (PP §3.2, L448), and lists this for supervisor confirmation (PP Appendix A item 5, L1297).
 - Reviewers must confirm three things: the pilot lake, whether original fieldwork is required, and the MVP scope (RR Executive summary, L30).
 - [R] Pilot risks and mitigations: winter terrain shadow in the narrow Rolwaling valley (use post-monsoon scenes and DEM-derived shadow masks); no recent bathymetry in hand (request the 2019 survey data first) (RR §5.3, L233). If access to the 2019 data is refused, PP falls back to "the Copernicus DEM and HMA DEMs only" (PP §7.4 Table 7.2, L1080).
 
 ### 2.5 Other lakes and areas
 
-- **Detector lakes.** At least 30 lakes in Nepal and its transboundary catchments, used only to train and test the lake detector, "selected from the GLO and ICIMOD inventories to cover shaded valleys, frequently frozen lakes, turbid proglacial lakes and small lakes" (PP §3.2, L464; PP §1.6, L232; RR §9, L350; RR §21, L908).
+- **Detector lakes.** At least 30 lakes in Nepal and its transboundary catchments, used only to train and test the lake detector, "selected from the GLO and ICIMOD inventories to cover shaded valleys, frequently frozen lakes, turbid proglacial lakes and small lakes" (PP §3.2, L464; PP §1.6, L232; RR §9, L350; RR §21, L909).
 - **Drainage-event lakes (RQ2).** Langmale, the Ngole lakes and the Purepu lake in Tibet (PP §1.6, L232; RR §11, L440).
 - **Susceptibility lakes (RQ3).** The lakes of ICIMOD's 2020 inventory (PP §1.6, L232): 3,624 lakes of at least 0.003 km² in the Koshi, Gandaki and Karnali basins, mapped from 2015 Landsat imagery (RR §8.2, L304).
 - **Field corridor.** The road-accessible part of the Tama Koshi corridor below Tsho Rolpa, around Gongar and Singati; the higher Rolwaling villages of Beding and Na only with the safety precautions; "The exact corridor will be fixed once access and the published footprints have been checked." (PP §3.2, L464)
@@ -190,7 +190,7 @@ Evidence-handling rules the methods depend on:
 - [R] Event records store the event type (GLOF, cascade, non-GLOF), the source lake when known and a confidence level, "so that 'GLOF' is never applied loosely" (RR §2, L141; PP §4.2 FR-08, L693).
 - Survey microdata are kept apart from public application data, in a restricted store the API cannot reach (MB §8, L404; RR §13, L520; PP §3.9, L658).
 
-Open points for DATA_POLICY.md (not resolved here): key-informant interviews are classed "Community-reported and expert" in both RR (L398) and PP (L506), although each record must carry exactly one class; RR labels the Module D anomaly layer only as "Derived" (RR §14.2, L625); the class of a HAND screening envelope (§9.4) is Not specified in the project documents.
+Open points for DATA_POLICY.md (not resolved here): key-informant interviews are classed "Community-reported and expert" in both RR (L398) and PP (L506), although each record must carry exactly one class; RR labels the Module D anomaly layer only as "Derived" (RR §14.2, L626); the class of a HAND screening envelope (§9.4) is Not specified in the project documents.
 
 ## 4. Terrain, DEMs and lake volume
 
@@ -213,7 +213,7 @@ Open points for DATA_POLICY.md (not resolved here): key-informant interviews are
 | Tsho Rolpa UAV DEM and bathymetry | May 2019; "Sub-metre to metre (to confirm)" | Dam geometry and lake depth at the pilot lake | One date; licence to confirm | UK NERC data service | RR §7, L273; PP Table 3.2, L481 |
 | NASADEM | February 2000; 30 m | A consistent year-2000 surface for change studies | Voids and artefacts on steep slopes | Public domain | RR §7, L269 |
 | ALOS World 3D (AW3D30) | 2006–2011; 30 m | Independent check on the other DEMs | Cloud and snow artefacts in high terrain | Free with JAXA terms | RR §7, L270 |
-| FABDEM | Copernicus DEM with forests and buildings removed; 30 m | Better bare-earth terrain for downstream valleys | Licence listed as non-commercial in mirrors | Fathom / University of Bristol | RR §7, L272; RR Appendix B, L1196 |
+| FABDEM | Copernicus DEM with forests and buildings removed; 30 m | Better bare-earth terrain for downstream valleys | Licence listed as non-commercial in mirrors | Fathom / University of Bristol | RR §7, L272; RR Appendix B, L1197 |
 | ICESat-2 (ATL06, ATL08) | 2018 onward; along-track points | Validates DEM heights and detects surface change | Sparse tracks | NSIDC | RR §7, L274 |
 | Mapbox Terrain-DEM | Mixed sources | Display only | Not citable or versioned for science | Mapbox access token | RR §7, L275 |
 
@@ -235,8 +235,8 @@ Terrain products for Module A (PP §3.4, L542): "The Copernicus DEM is reproject
 ### 4.4 Lake volume
 
 - [E] "Lake volume cannot be measured from optical imagery or a DEM; it needs bathymetry or empirical area–volume scaling with large uncertainty (Cook and Quincey, 2015). Project Bajra will report volume only from published surveys." (RR §7, L282; PP §2.2, L272). Volume estimates beyond published bathymetric surveys are out of scope (PP §1.6, L236).
-- Published volumes recorded in RR: Imja Tsho 78.4 million m³ with 150 m maximum depth (2014); Lower Barun 112.3 million m³ with 205 m maximum depth (October 2015) (RR §5.1, L197; RR Appendix A6, L1119). Imja's surveys used different methods, "so these are not a single consistent series" (RR Appendix A6, L1099; PP §2.2, L270).
-- Tsho Rolpa: no volume is confirmed at source (RR Appendix B, L1194). A figure that RR marks "[P] Not verified at source" (RR Appendix A6, L1111) must not be used as a published survey value.
+- Published volumes recorded in RR: Imja Tsho 78.4 million m³ with 150 m maximum depth (2014); Lower Barun 112.3 million m³ with 205 m maximum depth (October 2015) (RR §5.1, L197; RR Appendix A6, L1120). Imja's surveys used different methods, "so these are not a single consistent series" (RR Appendix A6, L1100; PP §2.2, L270).
+- Tsho Rolpa: no volume is confirmed at source (RR Appendix B, L1195). A figure that RR marks "[P] Not verified at source" (RR Appendix A6, L1112) must not be used as a published survey value.
 - Depths from published bathymetric surveys carry the class `observed` (PP Table 3.4, L524).
 
 ## 5. Module A: lake detection
@@ -270,7 +270,7 @@ Terrain products for Module A (PP §3.4, L542): "The Copernicus DEM is reproject
 
 ### 5.3 Cloud, shadow and radiometry
 
-- Sentinel-2 cloud: Cloud Score+, "with the threshold tuned on the training lakes; GLO used a threshold of 0.6" (PP §3.4, L536; RR Appendix A10, L1164). Cloud Score+ is imperfect over bright snow and ice (PP Table 3.2, L478) and removes cloud "only partly" (PP §2.3, L282).
+- Sentinel-2 cloud: Cloud Score+, "with the threshold tuned on the training lakes; GLO used a threshold of 0.6" (PP §3.4, L536; RR Appendix A10, L1165). Cloud Score+ is imperfect over bright snow and ice (PP Table 3.2, L478) and removes cloud "only partly" (PP §2.3, L282).
 - Landsat clouds, cloud shadows and snow: from the Collection 2 quality band (PP §3.4, L536).
 - "Cloud shadow and terrain shadow will be recorded separately because they have different causes and need different handling." (PP §3.4, L536). Terrain shadow comes from the DEM cast-shadow mask (PP §3.4, L542; RR §5.3, L233).
 - Both archives are used as surface reflectance, "so no separate atmospheric correction is planned" (PP §3.4, L538). No topographic normalisation (PP §3.4, L542).
@@ -438,13 +438,13 @@ Not specified in the project documents: the segment model or cost function; the 
 
 - "This is experimental." (MB §5, L215). [R] "Module C is a research experiment that may end in a negative result" (RR §9, L334); feasibility "Medium to low" (RR §9, L340). PP: "It is designed on the assumption that it may fail." (PP §3.5.3, L574)
 - MB Milestone 6: "Implement only after the core data pipeline is working. Use the methodology and validation gates from the research report." (MB §9, L503-505)
-- RR changed the brief's "AI-based susceptibility as a core product feature" into "a gated research experiment"; in RR's plan the risk page is to show cited expert assessments first (RR §20.1, L870).
+- RR changed the brief's "AI-based susceptibility as a core product feature" into "a gated research experiment"; in RR's plan the risk page is to show cited expert assessments first (RR §20.1, L871).
 - Research question RQ3 and hypotheses H3a and H3b: VALIDATION_PLAN.md §2.
 
 ### 7.2 Labels: two designs that must never be mixed
 
 - [R] "Run two label designs and never mix them: (1) expert emulation, learning ICIMOD's ranks from remote-sensing features; (2) event-based case–control, comparing lakes before their outburst with matched lakes that did not burst, using pre-event Landsat features." (RR §9, L363). "Two label designs will be analysed separately and never mixed." (PP §3.5.3, L576). "Keep expert-rank emulation separate from event-based case-control analysis." (MB §5, L223)
-- **Expert emulation.** [E] Bajracharya et al. (2020) ranked 47 of 3,624 lakes as potentially dangerous, "about 1.3%" (RR §9, L362): Rank I (31), II (12), III (4), built on 2015 imagery, and Rank I "includes lakes already lowered" (RR §8.3, L314). Of the 47, 42 are in the Koshi basin (RR Appendix A5, L1086). PP's design: positives are the 47 ranked lakes; because 1,358 erosional and valley lakes were excluded from ICIMOD's analysis, negatives are "restricted to lakes that entered the screening but were not ranked, which leaves positives at about 2% of the sample" (PP §3.5.3, L576).
+- **Expert emulation.** [E] Bajracharya et al. (2020) ranked 47 of 3,624 lakes as potentially dangerous, "about 1.3%" (RR §9, L362): Rank I (31), II (12), III (4), built on 2015 imagery, and Rank I "includes lakes already lowered" (RR §8.3, L314). Of the 47, 42 are in the Koshi basin (RR Appendix A5, L1087). PP's design: positives are the 47 ranked lakes; because 1,358 erosional and valley lakes were excluded from ICIMOD's analysis, negatives are "restricted to lakes that entered the screening but were not ranked, which leaves positives at about 2% of the sample" (PP §3.5.3, L576).
 - **Event-based case–control.** "Lakes that produced an outburst, described by their features before the event, will be compared with matched lakes in similar settings that did not. This second design will be attempted only if enough events have a confirmed source lake and usable pre-event imagery." (PP §3.5.3, L576). Event sources: the HMA GLOF database (697 GLOFs, 1833–2022) and the global GLOF database (3,151 reported GLOFs, 850–2022) (RR §8.1, L292-293; PP Table 2.1, L315).
 - Rounce et al. (2017) labels combine hazard with downstream impact, "so it is a risk label" (RR §8.3, L315); label types are never merged (RR §8.4, L330).
 - Not specified in the project documents: the matching criteria; the minimum number of events that makes the event design viable.
@@ -457,7 +457,7 @@ Not specified in the project documents: the segment model or cost function; the 
 
 - [R] "lake area and growth rate, contact with the parent glacier, steep slopes that could shed ice or rock into the lake, dam geometry proxies from the DEM, upstream lakes, elevation and lake type" (RR §9, L364).
 - PP: the same list, with glacier contact "from RGI 7.0" and "the extent of steep slopes above the lake that could shed ice or rock into it" (PP §3.5.3, L578). "Several of these attributes resemble the criteria that experts used to rank lakes, so the expert-emulation design is partly circular." (PP §3.5.3, L578)
-- Seismic information is not a model feature; [R] "Show earthquake catalogue context only" (RR §20.1, L873).
+- Seismic information is not a model feature; [R] "Show earthquake catalogue context only" (RR §20.1, L874).
 - Not specified in the project documents: slope thresholds, the dam-geometry proxies, how "upstream lakes" and "lake type" are coded.
 
 ### 7.4 Models, in order
@@ -466,7 +466,7 @@ Not specified in the project documents: the segment model or cost function; the 
 | --- | --- | --- |
 | 1 | Prevalence baseline | RR §9, L365; PP §3.5.3, L580 |
 | 2 | Rule baseline reproducing ICIMOD's criteria ("as far as they are documented", PP) | RR §9, L365; PP §3.5.3, L580 |
-| 3 | L2-regularised logistic regression: "the reference that the more complex models must beat, because it is transparent and hard to overfit with few positives" | RR §9, L365; RR §21, L903; PP §3.5.3, L580 |
+| 3 | L2-regularised logistic regression: "the reference that the more complex models must beat, because it is transparent and hard to overfit with few positives" | RR §9, L365; RR §21, L904; PP §3.5.3, L580 |
 | 4 | Shallow decision tree | RR §9, L365; PP §3.5.3, L580 |
 | 5 | Random Forest | RR §9, L365; PP §3.5.3, L580 |
 | 6 | XGBoost (Chen and Guestrin, 2016) | RR §9, L365; PP §3.5.3, L580 |
@@ -502,13 +502,13 @@ PP's stated limitation for Random Forest and XGBoost: "Overfitting with only 47 
 
 ⚠ Discrepancy (to be resolved in DECISIONS.md): **Gate C definition.** RR: "[R] Go/no-go: the model reaches the Risk Intelligence page only if it beats both logistic regression and the rule baseline on PR-AUC under spatial cross-validation, with non-overlapping bootstrap intervals. Otherwise the result is published as a negative finding in the Research Lab." (RR §9, L370). PP: "A model's scores will appear outside the Research Lab only if the model outperforms the prevalence and rule-based baselines in PR-AUC under spatial cross-validation, with non-overlapping bootstrap intervals; a decision tree, Random Forest or XGBoost model must, in addition, outperform logistic regression in the same way." (PP §3.5.3, L586). The wordings differ on which baselines every model must beat and on whether logistic regression itself can pass. MB: "Do not publish a susceptibility score unless the validation gate defined in the research report is satisfied." (MB §5, L229)
 
-⚠ Discrepancy (to be resolved in DECISIONS.md): **where gated scores appear.** RR names "the Risk Intelligence page" (RR §9, L370) or "the Risk page" (RR Executive summary, L27; RR §21, L917) and plans a "Risk (expert assessments first)" page (RR §16, L779). PP names the "Assessments" view, "called Assessments rather than Risk because Project Bajra does not compute risk" (PP §4.1, L676; PP FR-09, L694). MB names a module "F. Experimental Risk Research", kept "separate from operational warnings" (MB §7, L359-365).
+⚠ Discrepancy (to be resolved in DECISIONS.md): **where gated scores appear.** RR names "the Risk Intelligence page" (RR §9, L370) or "the Risk page" (RR Executive summary, L27; RR §21, L918) and plans a "Risk (expert assessments first)" page (RR §16, L780). PP names the "Assessments" view, "called Assessments rather than Risk because Project Bajra does not compute risk" (PP §4.1, L676; PP FR-09, L694). MB names a module "F. Experimental Risk Research", kept "separate from operational warnings" (MB §7, L359-365).
 
 Points on which the documents agree:
 
-- Planned gate date: 30 July 2027 (RR §16, L765; PP §3.5.3, L586).
-- Until the gate is passed, scores stay in the Research Lab (RR §14.2, L624; RR §21, L917; PP §4.7, L867).
-- If passed, scores are "presented as a relative ranking among inventoried lakes, labelled 'predicted' and shown with their intervals; they will not be described as outburst probabilities" (PP §3.5.3, L586); RR's planned layer would show a lake symbol by percentile with an uncertainty ring (RR §14.2, L624).
+- Planned gate date: 30 July 2027 (RR §16, L766; PP §3.5.3, L586).
+- Until the gate is passed, scores stay in the Research Lab (RR §14.2, L625; RR §21, L918; PP §4.7, L867).
+- If passed, scores are "presented as a relative ranking among inventoried lakes, labelled 'predicted' and shown with their intervals; they will not be described as outburst probabilities" (PP §3.5.3, L586); RR's planned layer would show a lake symbol by percentile with an uncertainty ring (RR §14.2, L625).
 - If no model passes, the result is reported as a negative finding (RR §9, L370; PP §3.5.3, L586).
 - The structured expert judgements give the experiment an independent comparison (RR §10.1, L395; PP §3.3.2, L510).
 
@@ -516,18 +516,18 @@ Points on which the documents agree:
 
 ## 8. Module D: environmental conditions (unscheduled, deferred)
 
-**Name.** RR changed the brief's "Environmental trigger monitoring" to "Environmental conditions" and limited it to baseline anomalies: "No ground truth for triggers; coarse reanalysis; easy to read as a forecast" (RR §20.1, L871). RR §9 heads the module "Module D: environmental anomalies" (RR L372).
+**Name.** RR changed the brief's "Environmental trigger monitoring" to "Environmental conditions" and limited it to baseline anomalies: "No ground truth for triggers; coarse reanalysis; easy to read as a forecast" (RR §20.1, L872). RR §9 heads the module "Module D: environmental anomalies" (RR L372).
 
 **Schedule.** MB defines no milestone for Module D (MB §9, L406-516), so it is unscheduled (deferred). MB's database list includes an environmental-observations table (MB §8, L389).
 
-⚠ Discrepancy (to be resolved in DECISIONS.md): **Module D scheduling.** RR specifies the module (RR §9, L372-377) and lists "Module D baselines" among the phase 4 deliverables (RR §16, L777); RR postpones only "Environmental anomaly badges beyond simple baseline percentiles" (RR §21, L918) and says Modules C and D "can slip without delaying" the MVP (RR §16, L770). PP deliberately defers meteorological data to "a later phase, in which they would be presented only as descriptive anomalies" (PP §3.3.1, L492) and lists "descriptive weather and climate anomalies" as postponed (PP §6.2, L1008). MB has no Module D milestone.
+⚠ Discrepancy (to be resolved in DECISIONS.md): **Module D scheduling.** RR specifies the module (RR §9, L372-377) and lists "Module D baselines" among the phase 4 deliverables (RR §16, L778); RR postpones only "Environmental anomaly badges beyond simple baseline percentiles" (RR §21, L919) and says Modules C and D "can slip without delaying" the MVP (RR §16, L771). PP deliberately defers meteorological data to "a later phase, in which they would be presented only as descriptive anomalies" (PP §3.3.1, L492) and lists "descriptive weather and climate anomalies" as postponed (PP §6.2, L1008). MB has no Module D milestone.
 
 **Method as specified in RR (not scheduled):**
 
 - [R] "Compute standardised anomalies and percentiles against a 1991–2020 baseline for temperature, precipitation and snow cover (ERA5-Land, GPM IMERG, MODIS), plus lake-area and lake-ice anomalies from Modules A and B." (RR §9, L374)
 - [R] "Use Isolation Forest (Liu et al., 2008) only to explore multivariate oddities, and review every flag by hand." (RR §9, L375)
 - [E] "There is no ground truth for trigger conditions, and outbursts are so rare that any alert rule would have very low precision." [P] A 2026 preprint reports some timing signal in antecedent weather (ROC 0.73–0.83), "which is far from an operational forecast" (RR §9, L376).
-- Display: a badge on the lake "with the baseline stated", off by default (RR §14.2, L625).
+- Display: a badge on the lake "with the baseline stated", off by default (RR §14.2, L626).
 - Validation: "Case-study plausibility only" (RR §9, L341; VALIDATION_PLAN.md §6).
 
 | Dataset | Years, resolution | Limitation | Source |
@@ -564,13 +564,13 @@ Published scenarios named in the documents (these are published results, not Pro
 
 | Lake | Study | What it modelled, as recorded in RR | Source |
 | --- | --- | --- | --- |
-| Tsho Rolpa | Kayastha and Maskey (2024) | Froehlich (1995) peak estimate, NWS-BREACH hydrograph and 2D HEC-RAS on the 2015 ALOS PALSAR RTC DEM; 20 m breach peaks at 8,198 m³/s, 40 m breach at 26,662 m³/s, 20 m breach 40 years on at 10,662 m³/s | RR Appendix A6, L1109 |
-| Imja Tsho | Somos-Valenzuela et al. (2015) | Two-dimensional debris-flow model; impact at Dingboche for lowering of about 3 m, 10 m and 20 m | RR Appendix A6, L1102 |
-| Imja Tsho | Lala et al. (2018) | RAMMS and BASEMENT process chain; neither modelled case flooded outside the river channel at downstream villages | RR Appendix A6, L1103 |
-| Lower Barun | Sattar et al. (2021) | HEC-RAS for six settlements (peak discharge and arrival times); RR records "Full text not accessed" | RR §5.1, L200 and L207; RR Appendix B, L1193 |
-| Lower Barun | Combined Upper and Lower Barun outburst study (2023) | Combined flow could exceed 85 km, inundating 60 buildings, motorable bridges and Arun hydropower infrastructure | RR Appendix A6, L1121 |
+| Tsho Rolpa | Kayastha and Maskey (2024) | Froehlich (1995) peak estimate, NWS-BREACH hydrograph and 2D HEC-RAS on the 2015 ALOS PALSAR RTC DEM; 20 m breach peaks at 8,198 m³/s, 40 m breach at 26,662 m³/s, 20 m breach 40 years on at 10,662 m³/s | RR Appendix A6, L1110 |
+| Imja Tsho | Somos-Valenzuela et al. (2015) | Two-dimensional debris-flow model; impact at Dingboche for lowering of about 3 m, 10 m and 20 m | RR Appendix A6, L1103 |
+| Imja Tsho | Lala et al. (2018) | RAMMS and BASEMENT process chain; neither modelled case flooded outside the river channel at downstream villages | RR Appendix A6, L1104 |
+| Lower Barun | Sattar et al. (2021) | HEC-RAS for six settlements (peak discharge and arrival times); RR records "Full text not accessed" | RR §5.1, L200 and L207; RR Appendix B, L1194 |
+| Lower Barun | Combined Upper and Lower Barun outburst study (2023) | Combined flow could exceed 85 km, inundating 60 buildings, motorable bridges and Arun hydropower infrastructure | RR Appendix A6, L1122 |
 
-GIS files for the Tsho Rolpa, Imja and Lower Barun scenarios are to be requested (RR §21, L928; PP §7.2, L1049). [R] If they cannot be obtained as GIS files: "Digitise from figures with stated positional error; label any own screening 'experimental'" (RR §20.2, L885).
+GIS files for the Tsho Rolpa, Imja and Lower Barun scenarios are to be requested (RR §21, L929; PP §7.2, L1049). [R] If they cannot be obtained as GIS files: "Digitise from figures with stated positional error; label any own screening 'experimental'" (RR §20.2, L886).
 
 *Implementation status:* published scenario ingestion and scenario provenance: Planned (M5); not implemented.
 
@@ -606,13 +606,13 @@ GIS files for the Tsho Rolpa, Imja and Lower Barun scenarios are to be requested
 - [R] "Experimental screening: a HAND-based envelope (Nobre et al., 2011) marks land within set heights above the channel, labelled 'screening, not a flood model'." (RR §9, L383)
 - The height thresholds, the DEM used and the information class of the envelope are Not specified in the project documents.
 
-⚠ Discrepancy (to be resolved in DECISIONS.md): **HAND screening scope.** RR proposes an experimental HAND envelope (RR §9, L383; RR §20.2, L885). MB: "Use published flood-scenario extents in the first phase. Do not independently invent flood extents." (MB §5, L233-235). PP limits exposure to published scenarios and does not mention HAND screening (PP §1.6, L236; PP §3.6, L616).
+⚠ Discrepancy (to be resolved in DECISIONS.md): **HAND screening scope.** RR proposes an experimental HAND envelope (RR §9, L383; RR §20.2, L886). MB: "Use published flood-scenario extents in the first phase. Do not independently invent flood extents." (MB §5, L233-235). PP limits exposure to published scenarios and does not mention HAND screening (PP §1.6, L236; PP §3.6, L616).
 
 *Implementation status:* not in MB §9; scope unresolved; not implemented.
 
 ### 9.5 Empirical peak-discharge ranges
 
-- [R] "Empirical peak-discharge formulas show only order-of-magnitude ranges (Walder and O'Connor, 1997); one Tsho Rolpa study spans 7,759 to 90,296 m³/s." (RR §9, L383; Shrestha et al., 2012, in RR Appendix A6, L1110)
+- [R] "Empirical peak-discharge formulas show only order-of-magnitude ranges (Walder and O'Connor, 1997); one Tsho Rolpa study spans 7,759 to 90,296 m³/s." (RR §9, L383; Shrestha et al., 2012, in RR Appendix A6, L1111)
 - PP cites the same range and concludes: "A range that wide is why modelled outbursts must be presented as scenarios, not forecasts." (PP §2.7, L327)
 - Whether Project Bajra computes empirical estimates itself or only reports published ranges is Not specified in the project documents.
 
@@ -620,7 +620,7 @@ GIS files for the Tsho Rolpa, Imja and Lower Barun scenarios are to be requested
 
 ### 9.6 Own hydraulic modelling (deferred)
 
-- [R] "Own hydraulic modelling (HEC-RAS 2D or r.avaflow, Mergili et al., 2017) waits for phase 2 and a supervising hydrologist." (RR §9, L384). RR's reason for not showing own depth and velocity layers: they need "validated hydraulic outputs; common 2D models also ignore dam erosion and sediment" (RR §20.1, L872).
+- [R] "Own hydraulic modelling (HEC-RAS 2D or r.avaflow, Mergili et al., 2017) waits for phase 2 and a supervising hydrologist." (RR §9, L384). RR's reason for not showing own depth and velocity layers: they need "validated hydraulic outputs; common 2D models also ignore dam erosion and sediment" (RR §20.1, L873).
 - MB: deferred "with appropriate hydrological supervision" (MB §5, L239). PP: "dam-breach and hydraulic flood modelling" out of scope, "so that depth and velocity are shown only where published studies provide them" (PP §1.6, L236; PP §6.2, L1008).
 
 *Implementation status:* Deferred (phase 2); not implemented.
@@ -651,8 +651,8 @@ GIS files for the Tsho Rolpa, Imja and Lower Barun scenarios are to be requested
 
 - Difficult conditions (shadowed, partly frozen, turbid and cloud-edge scenes) are deliberately over-represented across all sensors (PP §3.3.2, L508).
 - "A versioned guideline will define what counts as the lake, including surface ice, connected ponds and the minimum mapping unit, and each outline will record the guideline version used. Annotators will work independently without seeing model output, and test lakes will be fixed before model development begins." (PP §3.3.2, L508; RR §10.6, L429)
-- Next steps named in RR: "Draft annotation guideline v0.1 and pilot it on 20 lake-dates" (RR §21, L930). MB: "Do not fabricate annotations. Build the annotation workflow and begin with a small manually verified pilot dataset." (MB §9, L479)
-- [R] Annotation risk: "Start in January; prioritise hard cases; accept 400 lake-dates as a floor" (RR §20.2, L884).
+- Next steps named in RR: "Draft annotation guideline v0.1 and pilot it on 20 lake-dates" (RR §21, L931). MB: "Do not fabricate annotations. Build the annotation workflow and begin with a small manually verified pilot dataset." (MB §9, L479)
+- [R] Annotation risk: "Start in January; prioritise hard cases; accept 400 lake-dates as a floor" (RR §20.2, L885).
 
 *Implementation status:* annotation format and ingestion: Planned (M3); not implemented. No annotations exist.
 
@@ -666,7 +666,7 @@ GIS files for the Tsho Rolpa, Imja and Lower Barun scenarios are to be requested
 
 ### 10.6 Ethics, consent and privacy (brief)
 
-- No participant contact before institutional ethics approval (RR §10.4, L415; PP §3.9, L654). Application in December 2026, approval targeted for 1 March 2027 (PP §3.9, L654; RR §16, L762).
+- No participant contact before institutional ethics approval (RR §10.4, L415; PP §3.9, L654). Application in December 2026, approval targeted for 1 March 2027 (PP §3.9, L654; RR §16, L763).
 - Consent read aloud in Nepali or the local language with a written copy offered; oral consent recorded without a signature; adults only; withdrawal at any time (RR §10.4, L417; PP §3.9, L656).
 - [E] Nepal's Individual Privacy Act, 2075 (2018) generally requires consent and has a research exception; [A] confirm current requirements with the ethics committee (RR §10.4, L416; PP §3.9, L658).
 - Responses under random IDs; any contact list in a separate encrypted file deleted when the study ends (RR §10.4, L418; PP §3.9, L658). Cells with fewer than five respondents are not published (RR §10.4, L418; PP §3.9, L658; PP NFR-06, L716). Survey microdata live in a restricted store the API cannot reach (RR §12, L473 and L520; PP §3.9, L658; MB §8, L404).
@@ -692,15 +692,15 @@ GIS files for the Tsho Rolpa, Imja and Lower Barun scenarios are to be requested
 | Published area series | Combine different sensors, methods and lake definitions (for example Amphulapche Lake reported separately at Imja) | PP §2.4, L290 |
 | Terrain | Copernicus DEM (2011–2015) predates some lake growth and is a surface model | RR §7, L264 and L268; PP §1.7, L242 |
 | Lake volume | Cannot be measured from optical imagery or a DEM | RR §7, L282 |
-| Flood scenarios | Few, dependent on breach assumptions, possibly available only as figures (digitising adds positional error); they describe what could happen, not predictions | PP §1.7, L244; RR §20.2, L885 |
+| Flood scenarios | Few, dependent on breach assumptions, possibly available only as figures (digitising adds positional error); they describe what could happen, not predictions | PP §1.7, L244; RR §20.2, L886 |
 | Empirical discharge | Order-of-magnitude ranges only (7,759 to 90,296 m³/s at Tsho Rolpa) | RR §9, L383; PP §2.7, L327 |
 | Exposure layers | GHSL interpolated between observed years and extrapolated after 2018; 100 m resolves narrow valley floors poorly; OpenStreetMap completeness varies | PP §3.6, L616; PP Table 3.2, L487-488 |
 | Susceptibility labels | Scarce and partly circular; a positive result would show agreement with expert judgement, not ability to anticipate outbursts | PP §1.7, L244; RR §9, L362 |
 | Spatial leakage | Random splits inflate skill; [P] a 2026 preprint finds scores near 0.9 falling to 0.54–0.76 against matched controls | RR §9, L366; PP §1.2, L189 |
 | Environmental data | No ground truth for triggers; reanalysis too coarse for steep terrain and biased at high elevation; IMERG underestimates orographic rain; MODIS has cloud gaps | RR §6, L249-251; RR §9, L376 |
-| Hazard scope | Lake-only framing; the deadliest recent event (Rasuwa, 2026) began without a lake | RR §20.1, L877; PP §1.6, L236 |
+| Hazard scope | Lake-only framing; the deadliest recent event (Rasuwa, 2026) began without a lake | RR §20.1, L878; PP §1.6, L236 |
 | Dependencies | Ethics approval, permission for the Gaurishankar Conservation Area, access to the 2019 Tsho Rolpa data and published model outputs, a glaciologist to review annotations | PP §1.7, L246 |
-| Team | [A] Three to four part-time students for about ten months | PP §1.7, L246; RR §16, L726 |
+| Team | [A] Three to four part-time students for about ten months | PP §1.7, L246; RR §16, L727 |
 | Transferability | "Findings from two lakes in the Koshi basin will not automatically transfer to lakes in different climatic or geological settings." | PP §1.7, L246 |
 | Hardware | Development may run on a modest laptop (8 GB RAM, RTX 2050 with 4 GB VRAM); prefer classical machine learning and avoid requiring a GPU for the core pipeline | MB §4, L130-142 |
 
@@ -708,17 +708,17 @@ GIS files for the Tsho Rolpa, Imja and Lower Barun scenarios are to be requested
 
 | Method | Position in the documents | Condition for revisiting | Sources |
 | --- | --- | --- | --- |
-| U-Net segmentation | Not in the MVP; a phase 2 option | Only if the Random Forest misses the Module A bar on ice or shadow cases and at least several hundred annotated chips exist | RR §9, L351; RR §20.1, L874; RR §21, L920; PP §1.6, L236; PP §3.5.1, L558; PP §6.2, L1008 |
+| U-Net segmentation | Not in the MVP; a phase 2 option | Only if the Random Forest misses the Module A bar on ice or shadow cases and at least several hundred annotated chips exist | RR §9, L351; RR §20.1, L875; RR §21, L921; PP §1.6, L236; PP §3.5.1, L558; PP §6.2, L1008 |
 | PyTorch or TensorFlow | Not used unless a later, justified experiment requires them | A justified research experiment | MB §3, L105 |
-| Sentinel-1 radar water mapping | Phase 2 option, "triggered by the Module A gate"; needs slope correction in steep terrain | Module A gate outcome | RR §6, L237 and L244; RR §20.1, L874; RR §21, L920; PP §1.6, L236; PP §6.2, L1008 |
-| NISAR L-band | Phase 2: deformation of moraines and slopes; products still being validated | Phase 2 | RR §6, L245; RR §21, L920 |
-| Corona and Hexagon film | Postponed; manual orthorectification, no spectral bands | Not specified in the project documents | RR §6, L246; RR §21, L920 |
-| Own hydraulic modelling (HEC-RAS 2D, r.avaflow); own depth and velocity layers | Phase 2 | A supervising hydrologist | RR §9, L384; RR §20.1, L872; RR §21, L919; MB §5, L239; PP §1.6, L236; PP §6.2, L1008 |
-| Alerts, notifications and user accounts | Excluded from the MVP; never a warning product | None stated | RR §21, L921; PP §1.6, L236; PP §4.1, L674; MB §1, L34 |
-| Regional scaling | Postponed beyond the three basins (RR) or beyond the lakes in PP §1.6 (PP) | Not specified in the project documents | RR §21, L921; PP §6.2, L1008 |
-| Slope deformation (InSAR) and cascade research | A later research track with specialists | Specialist support | RR §4, L176; RR §20.1, L877; PP §1.6, L236; PP §2.8, L344 |
-| Environmental anomalies (Module D) | Unscheduled (deferred); see the discrepancy in §8 | Not specified in MB | RR §21, L918; PP §6.2, L1008 |
-| Seismic information as a trigger input | Not a model feature; earthquake catalogue context only | None stated | RR §20.1, L873 |
+| Sentinel-1 radar water mapping | Phase 2 option, "triggered by the Module A gate"; needs slope correction in steep terrain | Module A gate outcome | RR §6, L237 and L244; RR §20.1, L875; RR §21, L921; PP §1.6, L236; PP §6.2, L1008 |
+| NISAR L-band | Phase 2: deformation of moraines and slopes; products still being validated | Phase 2 | RR §6, L245; RR §21, L921 |
+| Corona and Hexagon film | Postponed; manual orthorectification, no spectral bands | Not specified in the project documents | RR §6, L246; RR §21, L921 |
+| Own hydraulic modelling (HEC-RAS 2D, r.avaflow); own depth and velocity layers | Phase 2 | A supervising hydrologist | RR §9, L384; RR §20.1, L873; RR §21, L920; MB §5, L239; PP §1.6, L236; PP §6.2, L1008 |
+| Alerts, notifications and user accounts | Excluded from the MVP; never a warning product | None stated | RR §21, L922; PP §1.6, L236; PP §4.1, L674; MB §1, L34 |
+| Regional scaling | Postponed beyond the three basins (RR) or beyond the lakes in PP §1.6 (PP) | Not specified in the project documents | RR §21, L922; PP §6.2, L1008 |
+| Slope deformation (InSAR) and cascade research | A later research track with specialists | Specialist support | RR §4, L176; RR §20.1, L878; PP §1.6, L236; PP §2.8, L344 |
+| Environmental anomalies (Module D) | Unscheduled (deferred); see the discrepancy in §8 | Not specified in MB | RR §21, L919; PP §6.2, L1008 |
+| Seismic information as a trigger input | Not a model feature; earthquake catalogue context only | None stated | RR §20.1, L874 |
 | Vulnerability and risk indices | Not modelled or computed | None stated | RR "Risk vocabulary", L54-55; PP §1.6, L236 |
 | Lake volume beyond published bathymetry | Out of scope | None stated | RR §7, L282; PP §1.6, L236 |
 | Lower Barun analysis | See the discrepancy in §2.1 | After its planned lowering (RR) | RR §5.3, L232; PP §6.2, L1008 |
