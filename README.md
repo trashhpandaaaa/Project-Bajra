@@ -28,6 +28,8 @@ The build plan is in the [roadmap](docs/roadmap/README.md). Iteration 0 (setup a
 | [docs/PREREGISTRATION.md](docs/PREREGISTRATION.md) | Gate rules, hypotheses and tests, fixed before any test data is seen. Tagged `prereg-v1` once signed off. |
 | [research/protocols/annotation-guideline-v0.1.md](research/protocols/annotation-guideline-v0.1.md) | How to outline lakes for the reference set. Piloted in Iteration 1. |
 | [data/README.md](data/README.md) | Record of downloaded source data: versions, licences and checksums. The files themselves are not in Git. |
+| [research/lakes/README.md](research/lakes/README.md) | Draft lake list: the test, event and excluded lakes, and training candidates picked from GLO by a fixed rule. Draft for the same sign-off. |
+| [data/reference/published_lake_areas.csv](data/reference/published_lake_areas.csv) | Published areas of Tsho Rolpa and Imja Tsho, each with its source and the sentence it comes from (described in [data/README.md](data/README.md)). |
 
 The specs and the Iteration 0 documents cite RR, PP and the master brief by line number. Do not add or remove lines in those three files without updating the citations.
 

@@ -93,7 +93,7 @@ The analyses run in Python 3.12 (CP Table 7) with locked package versions. Every
 ### 3.1 Lakes
 
 - **Test lakes:** Tsho Rolpa and Imja Tsho.
-- **Training lakes:** at least 10 GLO lakes covering shaded valleys, frequently frozen lakes, turbid proglacial lakes and small lakes (CP §8.2; CP Table 2). They come from the lake list committed in Iteration 0, whose path and commit are recorded here at registration.
+- **Training lakes:** at least 10 GLO lakes covering shaded valleys, frequently frozen lakes, turbid proglacial lakes and small lakes (CP §8.2; CP Table 2). They come from the lake list committed in Iteration 0 ([research/lakes/lake-list.csv](../research/lakes/lake-list.csv)), whose commit is recorded here at registration.
 - **Event lakes:** Langmale, and the upper and lower Ngole lakes. Purepu is added only under D-09.
 
 ### 3.2 Reference set
@@ -244,7 +244,7 @@ An event counts as detected if the rule raises a flag at the first clear scene a
 
 ### 7.4 False-flag rate (proposed sample)
 
-- **Sample.** The full 1988–2026 series of Tsho Rolpa and Imja Tsho, the only full histories in Track 1. Neither lake appears in RR's table of documented events (RR §2, L118-132). Nor does the HMA GLOF database (v1.3.0, checked 14 December 2026). Its nearest recorded event is at Chokarma Tsho, a separate lake about 1.5 km north-west of Imja Tsho ([data/README.md](../data/README.md)).
+- **Sample.** The full 1988–2026 series of Tsho Rolpa and Imja Tsho, the only full histories in Track 1. Neither lake appears in RR's table of documented events (RR §2, L118-132). Nor does the HMA GLOF database (v1.3.0, checked 14 December 2026). Its nearest recorded event is at Chokarma Tsho, which HMA names as a separate lake. HMA's lake point for it is about 1.5 km north-west of Imja Tsho, but its ICIMOD ID is 315 m from Imja Tsho's, so AN checks which lake it is before registration ([data/README.md](../data/README.md); [lake list](../research/lakes/README.md)).
 - **Lowerings.** A flag whose interval spans a lowering (Tsho Rolpa in 2000, Imja Tsho in 2016) counts in the sensitivity test (§7.6), not as a false flag. That calendar year is left out of the lake-years.
 - **Lake-years.** For each lake, the time between its first and last high-confidence observations, in years, minus any years left out.
 - **Rate.** False flags per ten lake-years, with an exact Poisson 95% interval. The target is fewer than one (PP Table 3.6, L641; CP Table 6).

@@ -29,7 +29,7 @@ Notes for the project:
 - **GLO has no ICIMOD ID field.** Each lake is keyed by `GLO_ID`, which encodes its centre as `GLO_lon_lat`. A GLO lake is matched to an ICIMOD lake by location (outline overlap), not by ID. The Iteration 0 task that says "matched by ICIMOD lake ID" has been reworded to match.
 - **Coordinate systems.** Polygons are in ESRI:102025 (Asia North Albers Equal Area Conic), and centroids in EPSG:4326.
 - **Annual or maximum area.** `AREA` with `AREA_YEAR` in the annual files is one year's area. `AREA_DISSOLVED` in the unique-lake files is the maximum extent over 2017–2024, not an annual area.
-- **The three pilot-area lakes.** These are the nearest unique-lake centroids to the coordinates in each lake's ICIMOD ID. Confirm each by overlaying outlines when the lake list is fixed.
+- **The three pilot-area lakes.** These are the nearest unique-lake centroids to the coordinates in each lake's ICIMOD ID. The [draft lake list](../research/lakes/README.md) carries these matches, and AN confirms each by overlaying outlines before the sign-off.
 
   | Lake | ICIMOD ID | Nearest GLO_ID |
   | --- | --- | --- |
@@ -51,7 +51,7 @@ Notes for the project:
 
 Notes for the project. Each row is cited by its `GF_ID`.
 
-- **Tsho Rolpa and Imja Tsho (PREREGISTRATION §7).** No event is recorded at either lake. The nearest is Chokarma Tsho (GF_ID 594, GL086922E27899N), a separate moraine-dammed lake about 1.5 km north-west of Imja Tsho. Its event is undated and attributed to moraine collapse. The sources are ICIMOD reports from 2001 to 2011 and Nie et al. (2018).
+- **Tsho Rolpa and Imja Tsho (PREREGISTRATION §7).** No event is recorded at either lake. The nearest is Chokarma Tsho (GF_ID 594, GL086922E27899N), which HMA names as a separate moraine-dammed lake. Its event is undated and attributed to moraine collapse. HMA's two locations for it disagree: its lake point is about 1.5 km north-west of Imja Tsho, with no GLO lake within 600 m, but its ICIMOD ID is 315 m from Imja Tsho's own ID (GL086925E27898N). The lake list asks AN to settle which lake it is. The sources are ICIMOD reports from 2001 to 2011 and Nie et al. (2018).
 - **Langmale (D-09).** GF_ID 491: 20 April 2017, GL087138E27812N (Byers et al., 2019).
 - **Thame, 16 August 2024 (D-09).** GF_ID 733 records this event under another name and with different figures from RR's.
 
@@ -62,13 +62,37 @@ Notes for the project. Each row is cited by its `GF_ID`.
   | Lake area | 45,000 m² | 0.11 km² before the outburst (upper) |
   | Volume released | 340,000 m³ | About 0.77 million m³ (combined) |
 
-  The lake list must state which lake or lakes the event outlines cover.
+  The [draft lake list](../research/lakes/README.md) carries three GLO candidates for the two Ngole lakes, and AN settles which lake or lakes the event covers before the sign-off.
 - **Purepu (D-09).** GF_ID 759 records the 8 July 2025 drainage: a supraglacial lake on Purepu glacier, 638,000 m², with "(this study)" as its reference. There is no entry for the July 2023 drainage. That date still rests only on the preprint RR cites (RR Appendix A2, L1063).
+
+## Reference tables in the repository
+
+Small tables typed from publications live in `data/reference/` and are committed, unlike `data/raw/`.
+
+### `published_lake_areas.csv`
+
+Published areas of Tsho Rolpa and Imja Tsho, for the comparison in Iteration 4. There are 18 rows. Each row is one value as one publication gives it, with the page or section, the sentence it comes from (`excerpt`), and any reference the sentence cites (`cites`). Every excerpt was checked against the downloaded publication.
+
+| Publication | Values | Licence |
+| --- | --- | --- |
+| ICIMOD (2011), *Glacial Lakes and Glacial Lake Outburst Floods in Nepal* | Tsho Rolpa, 1957–59 to 2009 (7 values) | Reproduction for educational or non-profit purposes with acknowledgement. No commercial use without ICIMOD's and the GFDRR Secretariat's written permission |
+| Kayastha and Maskey (2024), *Proc. IAHS* 387, 59–63 | Tsho Rolpa, 2021 | CC BY 4.0 |
+| Haritashya et al. (2018), *Remote Sensing* 10(5), 798 | Imja Tsho, 1956 to 2017 (9 values); Amphulapche Lake, October 2014 | CC BY 4.0 in the article (the web page's metadata says 3.0) |
+
+Notes:
+
+- **Why Tsho Rolpa's series comes mostly from ICIMOD (2011).** Kayastha and Maskey give three values in their text: 0.23 km² (dated 1958 in Section 2 and 1959 in Section 4), 1.55 km² for 1999, both taken from earlier reports, and 1.65 km² for 2021 (also in their Table 1). The rest of their 1959–2021 series is only drawn, in their Figure 2, from ICIMOD's data up to 2011 and Google Earth images after that. The CSV takes the values up to 2009 from ICIMOD (2011) itself, and only the 2021 value from Kayastha and Maskey. No value was read off a figure.
+- **Information class.** Most values are `remote_sensing_derived`. Values from field surveys are `observed`. Rows whose class depends on a method the sentence does not name say "class to confirm" in `notes`.
+- **Disagreements are kept, not resolved.** Imja Tsho has two 2017 values in the same article (1.30 km² in Section 4.1, 1.33 km² in the abstract), and Kayastha and Maskey date Tsho Rolpa's 0.23 km² to both 1958 and 1959. Each value is a separate row, with the disagreement in `notes`.
 
 ## Not downloaded yet
 
 - **Randolph Glacier Inventory 7.0** (NSIDC, doi:10.5067/f6jmovy5navz). NSIDC needs a NASA Earthdata login, which a team member must create.
-- **ICIMOD 2020 lake outlines.** Whether they can be downloaded is still to be confirmed (Iteration 0).
+- **ICIMOD 2020 lake outlines.** Two records in ICIMOD's Regional Database System, both published 10 September 2020 under CC BY 4.0 (checked 14 December 2026):
+  - glacial lakes in the Koshi, Gandaki and Karnali basins, mapped from Landsat images of 2015–2016: [doi:10.26066/RDS.1971946](https://doi.org/10.26066/RDS.1971946);
+  - potentially dangerous glacial lakes, with each lake's size, type, altitude and hazard rank: [doi:10.26066/RDS.1971950](https://doi.org/10.26066/RDS.1971950).
+
+  Each record page has a DOWNLOAD button that runs in the browser. The catalogue's public attachments are only preview maps, so the data files could not be fetched from here, and whether the button asks for contact details is unknown. A team member downloads both through the button, then records here the format, MD5, field list and number of lakes, and whether the outlines carry ICIMOD's lake IDs. Until then the fallback stands: GLO outlines matched to ICIMOD's lakes by location.
 
 ## Re-downloading
 

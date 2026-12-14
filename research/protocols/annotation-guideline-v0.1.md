@@ -114,7 +114,7 @@ The fields follow the annotation record in RR §13 (L533) and add what the analy
 
 | Field | Type | Values |
 | --- | --- | --- |
-| `lake_id` | text | From the lake list |
+| `lake_id` | text | The `lake_id` column of the [lake list](../lakes/lake-list.csv) |
 | `scene_id` | text | From the chip's file name |
 | `annotator_code` | text | A1 to A4, never a name (DATA_POLICY §12) |
 | `guideline_version` | text | `0.1` |
