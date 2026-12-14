@@ -122,10 +122,10 @@ The licence of each source is recorded in the source register before anything de
 | Copernicus DEM GLO-30 | Free worldwide licence with attribution | As above | RR §7, L268; RR §19.2, L848 |
 | Landsat 5, 7, 8 and 9, Collection 2 Level-2 (USGS) | US public domain | Cite the USGS dataset DOIs (CP references [33]–[35]) | RR §19.2, L849; CP §13 |
 | Google Earth Engine | Noncommercial tiers; commercial use needs a paid licence | Use only for noncommercial research. Each member confirms the project qualifies (PP Appendix A item 13, L1305) | RR §19.2, L846; CP §8, §13 |
-| Glacial Lake Observatory outlines (Zenodo, doi:10.5281/zenodo.17802333) | CC BY 4.0 | Attribute Rawlins et al. (2026) | RR §8.2, L303; CP Table 4, §13 |
+| Glacial Lake Observatory outlines (Zenodo, doi:10.5281/zenodo.17802333) | CC BY 4.0, confirmed at download of v1.02 | Cite the dataset and Rawlins et al. (2026) | RR §8.2, L303; CP Table 4, §13; [data/README.md](../data/README.md) |
 | Cloud Score+ (Google) | Not recorded | Check at first use | CP Table 4 |
 | ICIMOD 2020 inventory (doi:10.53055/ICIMOD.773) | Not recorded | Cite it (CP §13). Check the licence of any downloaded outlines | CP Table 4, §8 |
-| HMA GLOF database (Zenodo) | Not recorded | Cite Shrestha et al. (2023). Check at download | CP Table 4 |
+| HMA GLOF database (Zenodo, doi:10.5281/zenodo.7271187) | Conflicting at download of v1.3.0: CC0 1.0 on the Zenodo record and in its LICENSE file, CC BY 4.0 in its README | Treat as CC BY 4.0 until the authors clarify: cite Shrestha et al. (2023) | CP Table 4; [data/README.md](../data/README.md) |
 | Randolph Glacier Inventory 7.0 (NSIDC, doi:10.5067/f6jmovy5navz) | Not recorded | Cite the RGI Consortium (2023). Check at download | CP Table 4 |
 | Published lake areas (Kayastha and Maskey, 2024; Haritashya et al., 2018) | Article licences not recorded | Each value cites its source. Check the article's licence before reproducing any figure or table | CP Table 4 |
 

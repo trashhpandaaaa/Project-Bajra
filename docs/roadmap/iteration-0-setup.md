@@ -52,7 +52,7 @@ The iteration falls over the holidays, so members can do most tasks separately. 
   - Record each lake's ICIMOD and GLO identifiers, its basin, and its role (test, training or event lake).
   - Fix the test lakes now: CP §9.4 names Tsho Rolpa and Imja Tsho.
 - [ ] (DE) Download the GLO outlines (Zenodo, CC BY 4.0), the HMA GLOF database (Zenodo) and RGI 7.0 (NSIDC). Record the licence, version and access date of each.
-- [ ] (SI) Confirm whether ICIMOD's 2020 lake outlines can be downloaded. If they cannot, use GLO outlines matched by ICIMOD lake ID (CP §8).
+- [ ] (SI) Confirm whether ICIMOD's 2020 lake outlines can be downloaded. If they cannot, use GLO outlines (CP §8). GLO has no ICIMOD ID field, so match its lakes to ICIMOD's by location, not by ID as CP §8 says ([data/README.md](../../data/README.md)).
 - [ ] (AN) Digitise the published area series into CSV, with their sources: Tsho Rolpa 1959–2021 (Kayastha and Maskey, 2024) and Imja Tsho 1956–2017 (Haritashya et al., 2018).
 
 ### Annotation protocol

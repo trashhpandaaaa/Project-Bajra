@@ -181,6 +181,12 @@ Details: PREREGISTRATION §4.
 - The Purepu dates rest on sources tagged [P] (VP §4.3).
 - CP tests change detection on Langmale 2017 and the Ngole lakes 2024 (CP §9.4).
 
+**What the HMA GLOF database records** (v1.3.0, checked 14 December 2026; details in [data/README.md](../data/README.md)).
+
+- Langmale: 20 April 2017, as above.
+- Thame, 16 August 2024: recorded as "Tomutse Lake" (GL086573E27827N; 4,800 m; 45,000 m²), not as the Ngole lakes RR describes (the upper lake reached 0.11 km² at 4,890 m; RR Appendix A3, L1069). The lake list must state which lake or lakes the event outlines cover.
+- Purepu: the 8 July 2025 drainage is recorded, the July 2023 drainage is not.
+
 **Proposed.**
 
 - The H2 events are Langmale (20 April 2017) and the Ngole lakes (16 August 2024).

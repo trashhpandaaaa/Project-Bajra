@@ -244,7 +244,7 @@ An event counts as detected if the rule raises a flag at the first clear scene a
 
 ### 7.4 False-flag rate (proposed sample)
 
-- **Sample.** The full 1988–2026 series of Tsho Rolpa and Imja Tsho, the only full histories in Track 1. Neither lake appears in RR's table of documented events (RR §2, L118-132). This is checked against the HMA GLOF database when it is downloaded.
+- **Sample.** The full 1988–2026 series of Tsho Rolpa and Imja Tsho, the only full histories in Track 1. Neither lake appears in RR's table of documented events (RR §2, L118-132). Nor does the HMA GLOF database (v1.3.0, checked 14 December 2026). Its nearest recorded event is at Chokarma Tsho, a separate lake about 1.5 km north-west of Imja Tsho ([data/README.md](../data/README.md)).
 - **Lowerings.** A flag whose interval spans a lowering (Tsho Rolpa in 2000, Imja Tsho in 2016) counts in the sensitivity test (§7.6), not as a false flag. That calendar year is left out of the lake-years.
 - **Lake-years.** For each lake, the time between its first and last high-confidence observations, in years, minus any years left out.
 - **Rate.** False flags per ten lake-years, with an exact Poisson 95% interval. The target is fewer than one (PP Table 3.6, L641; CP Table 6).
