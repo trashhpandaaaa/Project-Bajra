@@ -22,18 +22,13 @@ The build plan is in the [roadmap](docs/roadmap/README.md). Iteration 0 (setup a
 | [docs/SCIENTIFIC_METHODS.md](docs/SCIENTIFIC_METHODS.md) | Methods for Modules A–E, compiled from RR, PP and the master brief. |
 | [docs/VALIDATION_PLAN.md](docs/VALIDATION_PLAN.md) | Research hypotheses, validation designs, gates and acceptance criteria. |
 | [docs/roadmap/README.md](docs/roadmap/README.md) | The build planned as iterations: the 8-week course build (Track 1) and the platform (Track 2), with tasks, exit criteria and review logs. |
+| [docs/MASTER_BRIEF.md](docs/MASTER_BRIEF.md) | Master development instruction for the build. Cited in the specs as MB. Its prose says "Project Bajra" where the original said "GLOFGuard" (the file names it mentions are unchanged); nothing else was edited. |
+| [docs/DECISIONS.md](docs/DECISIONS.md) | Decisions D-01 to D-21, which settle disagreements between RR, PP, the master brief and the course proposal. Draft for team sign-off on Wednesday 30 December 2026. |
+| [docs/DATA_POLICY.md](docs/DATA_POLICY.md) | Binding rules on information classes, provenance, licences and wording. Draft for the same sign-off. |
+| [docs/PREREGISTRATION.md](docs/PREREGISTRATION.md) | Gate rules, hypotheses and tests, fixed before any test data is seen. Tagged `prereg-v1` once signed off. |
+| [research/protocols/annotation-guideline-v0.1.md](research/protocols/annotation-guideline-v0.1.md) | How to outline lakes for the reference set. Piloted in Iteration 1. |
 
-The two specs cite RR and PP by line number. Do not add or remove lines in those two files without updating the citations.
-
-### Not yet in the repository
-
-The specs refer to three documents that do not exist here yet:
-
-- `MASTER_BRIEF.md`: the master development instruction
-- `DATA_POLICY.md`: binding rules on information classes and provenance
-- `DECISIONS.md`: where disagreements between RR, PP and the master brief are resolved
-
-Iteration 0 of the roadmap adds all three to `docs/`.
+The specs and the Iteration 0 documents cite RR, PP and the master brief by line number. Do not add or remove lines in those three files without updating the citations.
 
 ## Code layout
 

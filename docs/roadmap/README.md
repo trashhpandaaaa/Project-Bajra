@@ -33,7 +33,7 @@ This roadmap breaks the build of Project Bajra into short iterations. Each itera
 | RR | [Phase 1 research and technical feasibility report](../reports/phase1-research-report.md) |
 | PP | [Academic project proposal](../proposals/academic-proposal.md) |
 | CP | [Course proposal](../proposals/dsml-course-proposal.docx) for Data Science and Machine Learning (its working copy is a Claude Doc; see the root README) |
-| MB | Master brief, to be saved as `docs/MASTER_BRIEF.md` in Iteration 0 |
+| MB | [Master brief](../MASTER_BRIEF.md), the master development instruction |
 | SCIENTIFIC_METHODS | [Scientific methods](../SCIENTIFIC_METHODS.md) |
 | VALIDATION_PLAN | [Validation plan](../VALIDATION_PLAN.md) |
 

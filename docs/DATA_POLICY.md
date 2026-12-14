@@ -10,7 +10,7 @@ This policy sets the rules for everything Project Bajra stores, shows or publish
 - PP = [academic proposal](proposals/academic-proposal.md).
 - CP = [DSML course proposal](proposals/dsml-course-proposal.docx).
 - SM = [SCIENTIFIC_METHODS.md](SCIENTIFIC_METHODS.md).
-- MB = MASTER_BRIEF.md (not yet in the repository; MB citations are copied from SM).
+- MB = [master brief](MASTER_BRIEF.md), the master development instruction.
 - D-nn = an entry in [DECISIONS.md](DECISIONS.md).
 
 ## 1. Scope

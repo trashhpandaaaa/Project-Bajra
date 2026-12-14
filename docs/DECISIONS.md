@@ -10,7 +10,7 @@ This log settles the points on which the project documents disagree or say nothi
 - PP = [academic proposal](proposals/academic-proposal.md).
 - CP = [DSML course proposal](proposals/dsml-course-proposal.docx), with section and table numbers as in the submitted document.
 - SM = [SCIENTIFIC_METHODS.md](SCIENTIFIC_METHODS.md); VP = [VALIDATION_PLAN.md](VALIDATION_PLAN.md). "SM n" and "VP n" are items in their appendix lists of discrepancies.
-- MB = MASTER_BRIEF.md. It is not yet in the repository, so the MB citations here are copied from SM and VP.
+- MB = [master brief](MASTER_BRIEF.md), the master development instruction.
 
 ## How this log works
 

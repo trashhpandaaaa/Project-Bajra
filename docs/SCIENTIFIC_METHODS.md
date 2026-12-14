@@ -4,7 +4,7 @@ This document specifies the scientific methods Project Bajra plans to use for la
 
 **Status:** Specification; nothing in this document has been implemented or validated yet (Milestone 0, December 2026). PP records that, when it was drafted, no imagery had been processed, no field data collected and no software written (PP §3.1, L408). Every performance figure below is a target, gate or plan, never a result.
 
-**Sources:** RR = `docs/reports/phase1-research-report.md` (Phase 1 research and technical feasibility report, as of 2 December 2026); PP = `docs/proposals/academic-proposal.md` (formal academic project proposal, draft for supervisor review, December 2026); MB = `MASTER_BRIEF.md` (Project Bajra master development instruction; it calls the proposal `GLOFGuard_Formal_Academic_Proposal.md`, which is PP). MB treats RR and PP as the authoritative project specifications (MB §2, L38-46) and says "Do not silently change scientific decisions." (MB §2, L60) and defines development milestones M0–M7 (MB §9, L406-516).
+**Sources:** RR = `docs/reports/phase1-research-report.md` (Phase 1 research and technical feasibility report, as of 2 December 2026); PP = `docs/proposals/academic-proposal.md` (formal academic project proposal, draft for supervisor review, December 2026); MB = `docs/MASTER_BRIEF.md` (Project Bajra master development instruction; it calls the proposal `GLOFGuard_Formal_Academic_Proposal.md`, which is PP). MB treats RR and PP as the authoritative project specifications (MB §2, L38-46) and says "Do not silently change scientific decisions." (MB §2, L60) and defines development milestones M0–M7 (MB §9, L406-516).
 
 ## Conventions
 

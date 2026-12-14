@@ -4,7 +4,7 @@ This plan sets out how Project Bajra's methods and research hypotheses are to be
 
 **Status:** Plan; no validation has been carried out and no gate or hypothesis has been evaluated (Milestone 0, December 2026). Nothing in this document has been implemented or validated yet.
 
-**Sources:** RR = `docs/reports/phase1-research-report.md` (Phase 1 research and technical feasibility report, as of 2 December 2026); PP = `docs/proposals/academic-proposal.md` (formal academic project proposal, draft for supervisor review, December 2026); MB = `MASTER_BRIEF.md` (Project Bajra master development instruction; it calls the proposal `GLOFGuard_Formal_Academic_Proposal.md`, which is PP).
+**Sources:** RR = `docs/reports/phase1-research-report.md` (Phase 1 research and technical feasibility report, as of 2 December 2026); PP = `docs/proposals/academic-proposal.md` (formal academic project proposal, draft for supervisor review, December 2026); MB = `docs/MASTER_BRIEF.md` (Project Bajra master development instruction; it calls the proposal `GLOFGuard_Formal_Academic_Proposal.md`, which is PP).
 
 ## Conventions
 
