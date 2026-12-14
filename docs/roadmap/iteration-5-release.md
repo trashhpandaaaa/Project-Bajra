@@ -23,7 +23,7 @@ A release that someone outside the team could rebuild from a fresh clone. It is 
 
 - [ ] Reproducibility drill (PP NFR-02):
   - on a different member's laptop, clone the repository fresh;
-  - run `make reproduce LAKE=imja`;
+  - run `make reproduce LAKE=imja_tsho`;
   - check that the regenerated history and Gate A report match the release by checksum.
 
 ### ML

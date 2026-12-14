@@ -4,7 +4,7 @@
 | --- | --- |
 | Dates | Tuesday 15 December 2026 to Sunday 3 January 2027 |
 | Sign-off meeting | Wednesday 30 December 2026 |
-| Status | Not started |
+| Status | In progress. Drafts are ready for the team to review (14 December 2026) |
 | Track | 1 (course build) |
 
 ## Goal
@@ -13,12 +13,46 @@ By Monday 4 January, every decision, account and protocol that week 1 depends on
 
 The iteration falls over the holidays, so members can do most tasks separately. Only the sign-off needs everyone together.
 
+## Where things stand (14 December 2026)
+
+The drafts are on the branch `iteration-0-drafts`. No box below is ticked until the team has reviewed the work.
+
+| Task | State | Still to do, and by whom |
+| --- | --- | --- |
+| `DECISIONS.md` | Drafted: D-01 to D-21, all "Proposed", and the items deferred to Track 2 | Everyone reads it before the sign-off. The supervisor agrees D-01 |
+| `MASTER_BRIEF.md` | Saved word for word, with the project's new name. All 109 MB citations in the specs fall inside the section they name | Nothing |
+| `DATA_POLICY.md` | Drafted. Licences recorded for GLO, the HMA database, ICIMOD's 2020 datasets and the published areas | Everyone reads it |
+| `PREREGISTRATION.md` | Drafted, not tagged | ML records the lake list's commit, then tags `prereg-v1` after the sign-off |
+| Earth Engine | Not started | Each member registers and runs a test query |
+| Tools | Not started | Each member installs Git, uv, Python 3.12, VS Code and QGIS LTR |
+| GitHub access and branch protection | Not started | SI |
+| Shared drive for chips | Not started | DE |
+| Lake list | Drafted in [research/lakes/](../../research/lakes/README.md): the test, event and excluded lakes, 16 training candidates and 8 reserves | AN checks the candidates on imagery, keeps at least 10, and settles the Thame and Chokarma Tsho questions (its README lists the steps) |
+| GLO, HMA GLOF database | Downloaded and recorded in [data/README.md](../../data/README.md) | Nothing |
+| RGI 7.0 | Not downloaded: NSIDC needs a NASA Earthdata login | DE creates a login and downloads it |
+| ICIMOD 2020 outlines | Two records found, both CC BY 4.0. Their DOWNLOAD button runs in the browser, so the files could not be fetched automatically | SI downloads both through the button and records them in `data/README.md` |
+| Published area series | Typed into [data/reference/published_lake_areas.csv](../../data/reference/published_lake_areas.csv): 18 values, each checked against its source | AN reviews the rows marked "class to confirm" |
+| Annotation guideline v0.1 | Drafted | Optional: ask a DHM or ICIMOD glaciologist to review it |
+| Team agreement | Not started | At the sign-off meeting |
+
+## Sign-off meeting (Wednesday 30 December 2026)
+
+Proposed agenda:
+
+1. **Decisions.** Go through D-01 to D-21 in `DECISIONS.md`. For each one, accept or change it, then record who agreed and the date.
+2. **Data policy.** Accept `DATA_POLICY.md` or list the changes.
+3. **Lake list.** AN presents the checked list. The team accepts it, and the commit that holds it is recorded in `PREREGISTRATION.md` §3.1.
+4. **Preregistration.** Accept `PREREGISTRATION.md`.
+5. **Exit criteria.** Check each one below. Anything missing gets an owner and a date before Monday 4 January.
+6. **Team agreement.** Demo time, pull-request rules, where blockers are raised, and each member's weekly hours.
+7. **Merge and tag.** Open a pull request from `iteration-0-drafts` to `main`, review it and merge it. Then ML tags the merge commit `prereg-v1` and pushes the tag, so that the tag sits on `main`.
+
 ## Tasks
 
 ### Decisions (everyone; AN keeps the list)
 
 - [ ] Create `docs/DECISIONS.md`. For each decision, record the question, the options and where each comes from, the choice, who agreed and the date.
-- [ ] Settle decisions D-01 to D-18 (see "Decisions to settle" below). D-01 also needs the supervisor's agreement.
+- [ ] Settle decisions D-01 to D-18 (see "Decisions to settle" below), and D-19 to D-21, which came up while drafting the preregistration and the guideline ([DECISIONS.md](../DECISIONS.md)). D-01 also needs the supervisor's agreement.
 - [ ] Record the items under "Deferred to Track 2" as deferred, so they are not lost.
 
 ### Missing documents
